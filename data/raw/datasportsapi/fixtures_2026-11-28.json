@@ -35433,7 +35433,7 @@
                 "period2": 11,
                 "period3": 6,
                 "period4": 11,
-                "period5": 10
+                "period5": 11
               },
               "point": null,
               "redCards": null,
@@ -35471,7 +35471,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 2,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -35482,7 +35482,7 @@
                 "period2": 7,
                 "period3": 11,
                 "period4": 9,
-                "period5": 11
+                "period5": 13
               },
               "point": null,
               "redCards": null,
@@ -35543,7 +35543,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": "away",
+            "winner": "home",
             "xgAvailable": null
           },
           {
@@ -80279,14 +80279,16 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 4
+                "period1": 11,
+                "period2": 11,
+                "period3": 11
               },
               "point": null,
               "redCards": null,
@@ -80331,7 +80333,9 @@
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 2
+                "period1": 9,
+                "period2": 9,
+                "period3": 3
               },
               "point": null,
               "redCards": null,
@@ -80398,7 +80402,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "away",
             "xgAvailable": null
           },
           {
@@ -170615,8 +170619,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "a05c4ebd32d7a60d2c8b1eba3b8de63e12bae443d94e987607a7ab6427915f45"
+      "sha256": "d872a13eeb15f4bdbdc4d4884506ed1e546a381900d1dc9d10bf8909079a6c9c"
     }
   ],
-  "retrieved_at": "2026-11-29T13:29:20.937937+00:00"
+  "retrieved_at": "2026-11-29T19:23:59.671849+00:00"
 }
