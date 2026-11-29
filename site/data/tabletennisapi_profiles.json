@@ -124,34 +124,128 @@
       "world_ranks": []
     },
     "aikaterini toliou": {
-      "status": "queued_not_checked",
+      "country": "GRE",
+      "display_name": "Toliou Aikaterini",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-29T07:46:54.420840+00:00",
+      "model_eligible": false,
+      "query_name": "Aikaterini Toliou",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "WS",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-28",
+          "lost": 0,
+          "played": 2,
+          "won": 2
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_tjk25pzj",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
     },
     "aleksandra nawrocka": {
-      "status": "queued_not_checked",
+      "country": "POL",
+      "display_name": "Nawrocka Aleksandra",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-29T07:47:06.713770+00:00",
+      "model_eligible": false,
+      "query_name": "Aleksandra Nawrocka",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "WS",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-28",
+          "lost": 1,
+          "played": 2,
+          "won": 1
+        },
+        {
+          "discipline": "WD",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-28",
+          "lost": 1,
+          "played": 1,
+          "won": 0
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_cthrjn5j",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": [
+        {
+          "discipline": "WD",
+          "list": "youth",
+          "points": 186,
+          "rank": 79,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "XD",
+          "list": "youth",
+          "points": 1000,
+          "rank": 76,
+          "week": "2026-48"
+        }
+      ]
     },
     "alicja lebek": {
-      "status": "queued_not_checked",
+      "country": "POL",
+      "display_name": "Lebek Alicja",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-29T07:47:19.147386+00:00",
+      "model_eligible": false,
+      "query_name": "Alicja Lebek",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "WS",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-28",
+          "lost": 2,
+          "played": 2,
+          "won": 0
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_4g8cq2df",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
     },
     "edwards imani taylor": {
-      "status": "queued_not_checked",
+      "candidate_count": 0,
+      "identity_note": "No exact full-name candidate was found in the provider player directory.",
+      "looked_up_at_utc": "2026-11-29T07:47:31.514596+00:00",
+      "model_eligible": false,
+      "query_name": "Imani Edwards-Taylor",
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "status": "not_found"
     },
     "girlea maria": {
-      "status": "queued_not_checked",
+      "country": "FIN",
+      "display_name": "Girlea Maria",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-29T07:47:37.733134+00:00",
+      "model_eligible": false,
+      "query_name": "Maria Girlea",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "WS",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-28",
+          "lost": 2,
+          "played": 2,
+          "won": 0
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_5ezx7wk8",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
     },
     "josephina neumann": {
       "country": "GER",

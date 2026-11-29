@@ -79787,15 +79787,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T19:25:00.000Z",
             "status": {
-              "code": 9,
-              "description": "2nd set",
-              "finish": null,
-              "period": "period2",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -79806,7 +79806,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "away",
             "xgAvailable": null
           },
           {
@@ -80377,15 +80377,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T19:45:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -81120,15 +81120,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T20:10:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -81710,15 +81710,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T20:20:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -82004,15 +82004,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T20:35:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -82751,15 +82751,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T21:00:00.000Z",
             "status": {
-              "code": 9,
-              "description": "2nd set",
-              "finish": null,
-              "period": "period2",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -82770,7 +82770,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "home",
             "xgAvailable": null
           },
           {
@@ -83347,15 +83347,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T21:20:00.000Z",
             "status": {
-              "code": 10,
-              "description": "3rd set",
-              "finish": null,
-              "period": "period3",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -83366,7 +83366,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "away",
             "xgAvailable": null
           },
           {
@@ -83490,15 +83490,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T21:20:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -84231,15 +84231,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T21:45:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -84966,15 +84966,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T22:10:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -85607,14 +85607,17 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 0
+                "period1": 6,
+                "period2": 11,
+                "period3": 11,
+                "period4": 11
               },
               "point": null,
               "redCards": null,
@@ -85652,14 +85655,17 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 1,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 2
+                "period1": 11,
+                "period2": 6,
+                "period3": 2,
+                "period4": 8
               },
               "point": null,
               "redCards": null,
@@ -85707,15 +85713,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-28T22:35:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -85726,7 +85732,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "away",
             "xgAvailable": null
           },
           {
@@ -86447,12 +86453,12 @@
             "stale": false,
             "startTime": "2026-11-28T23:00:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -87188,12 +87194,12 @@
             "stale": false,
             "startTime": "2026-11-28T23:25:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -87927,12 +87933,12 @@
             "stale": false,
             "startTime": "2026-11-28T23:50:00.000Z",
             "status": {
-              "code": 8,
-              "description": "1st set",
-              "finish": null,
-              "period": "period1",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -170589,8 +170595,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "7600b4ac10f99b2f4e28133eb3c0f0a12997d7e341538d60e8b00215343f921f"
+      "sha256": "daa5c349ca5fc42d08577ad2110771efc362397cb90db4bdc3f095b648142ed2"
     }
   ],
-  "retrieved_at": "2026-11-29T01:43:37.342726+00:00"
+  "retrieved_at": "2026-11-29T07:42:31.455542+00:00"
 }
