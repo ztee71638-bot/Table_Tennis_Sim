@@ -43144,7 +43144,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -43187,7 +43187,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -43234,15 +43234,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": false,
+            "stale": true,
             "startTime": "2026-11-28T22:05:00.000Z",
             "status": {
-              "code": 0,
-              "description": "Not started",
+              "code": 80,
+              "description": "Interrupted",
               "finish": null,
               "period": null,
-              "phase": "notstarted",
-              "type": "notstarted"
+              "phase": "interrupted",
+              "type": "interrupted"
             },
             "surface": null,
             "tier": null,
@@ -79685,7 +79685,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 1,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -79693,7 +79693,8 @@
               "penalties": null,
               "periods": {
                 "period1": 11,
-                "period2": 6
+                "period2": 11,
+                "period3": 11
               },
               "point": null,
               "redCards": null,
@@ -79739,7 +79740,8 @@
               "penalties": null,
               "periods": {
                 "period1": 4,
-                "period2": 0
+                "period2": 0,
+                "period3": 3
               },
               "point": null,
               "redCards": null,
@@ -81020,14 +81022,17 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 1,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 1
+                "period1": 6,
+                "period2": 11,
+                "period3": 12,
+                "period4": 7
               },
               "point": null,
               "redCards": null,
@@ -81065,14 +81070,17 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 2
+                "period1": 11,
+                "period2": 8,
+                "period3": 14,
+                "period4": 11
               },
               "point": null,
               "redCards": null,
@@ -81139,7 +81147,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "home",
             "xgAvailable": null
           },
           {
@@ -81610,14 +81618,17 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 2
+                "period1": 11,
+                "period2": 11,
+                "period3": 4,
+                "period4": 11
               },
               "point": null,
               "redCards": null,
@@ -81655,14 +81666,17 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 1,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 2
+                "period1": 8,
+                "period2": 5,
+                "period3": 11,
+                "period4": 1
               },
               "point": null,
               "redCards": null,
@@ -81729,7 +81743,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "away",
             "xgAvailable": null
           },
           {
@@ -81911,7 +81925,9 @@
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 1
+                "period1": 5,
+                "period2": 11,
+                "period3": 7
               },
               "point": null,
               "redCards": null,
@@ -81949,14 +81965,16 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 1
+                "period1": 11,
+                "period2": 13,
+                "period3": 11
               },
               "point": null,
               "redCards": null,
@@ -82023,7 +82041,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "home",
             "xgAvailable": null
           },
           {
@@ -82657,7 +82675,8 @@
               "penalties": null,
               "periods": {
                 "period1": 8,
-                "period2": 0
+                "period2": 10,
+                "period3": 6
               },
               "point": null,
               "redCards": null,
@@ -82695,7 +82714,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 1,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -82703,7 +82722,8 @@
               "penalties": null,
               "periods": {
                 "period1": 11,
-                "period2": 2
+                "period2": 12,
+                "period3": 11
               },
               "point": null,
               "redCards": null,
@@ -83243,7 +83263,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 2,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -83252,7 +83272,7 @@
               "periods": {
                 "period1": 11,
                 "period2": 11,
-                "period3": 10
+                "period3": 11
               },
               "point": null,
               "redCards": null,
@@ -170595,8 +170615,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "daa5c349ca5fc42d08577ad2110771efc362397cb90db4bdc3f095b648142ed2"
+      "sha256": "a05c4ebd32d7a60d2c8b1eba3b8de63e12bae443d94e987607a7ab6427915f45"
     }
   ],
-  "retrieved_at": "2026-11-29T07:42:31.455542+00:00"
+  "retrieved_at": "2026-11-29T13:29:20.937937+00:00"
 }

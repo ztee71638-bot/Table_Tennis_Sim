@@ -1,870 +1,127 @@
 {
   "profiles": {
-    "ananya donekal": {
-      "country": "IND",
-      "display_name": "Donekal Ananya",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T01:47:38.575788+00:00",
-      "model_eligible": false,
-      "query_name": "Ananya Donekal",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 2,
-          "played": 2,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_w72dse5b",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "ilona sztwiertnia": {
-      "country": "POL",
-      "display_name": "Sztwiertnia Ilona",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T01:47:50.890748+00:00",
-      "model_eligible": false,
-      "query_name": "Ilona Sztwiertnia",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 1,
-          "played": 2,
-          "won": 1
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_krf75rkp",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "debora vivarelli": {
-      "country": "ITA",
-      "display_name": "Vivarelli Debora",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T01:48:03.310085+00:00",
-      "model_eligible": false,
-      "query_name": "Debora Vivarelli",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 0,
-          "played": 1,
-          "won": 1
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_wty6dzk5",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "gajewska natalia": {
-      "country": "POL",
-      "display_name": "Gajewska Natalia",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T01:48:15.696614+00:00",
-      "model_eligible": false,
-      "query_name": "Natalia Gajewska",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 1,
-          "played": 1,
-          "won": 0
-        },
-        {
-          "discipline": "WD",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 1,
-          "played": 1,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_ff9qazg0",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "ainhoa cristobal": {
-      "country": "ESP",
-      "display_name": "Cristobal Ainhoa",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T01:48:28.092846+00:00",
-      "model_eligible": false,
-      "query_name": "Ainhoa Cristobal",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 0,
-          "played": 2,
-          "won": 2
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_nayang3s",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "aikaterini toliou": {
-      "country": "GRE",
-      "display_name": "Toliou Aikaterini",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T07:46:54.420840+00:00",
-      "model_eligible": false,
-      "query_name": "Aikaterini Toliou",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 0,
-          "played": 2,
-          "won": 2
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_tjk25pzj",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "aleksandra nawrocka": {
-      "country": "POL",
-      "display_name": "Nawrocka Aleksandra",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T07:47:06.713770+00:00",
-      "model_eligible": false,
-      "query_name": "Aleksandra Nawrocka",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 1,
-          "played": 2,
-          "won": 1
-        },
-        {
-          "discipline": "WD",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 1,
-          "played": 1,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_cthrjn5j",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "WD",
-          "list": "youth",
-          "points": 186,
-          "rank": 79,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "XD",
-          "list": "youth",
-          "points": 1000,
-          "rank": 76,
-          "week": "2026-48"
-        }
-      ]
-    },
-    "alicja lebek": {
-      "country": "POL",
-      "display_name": "Lebek Alicja",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T07:47:19.147386+00:00",
-      "model_eligible": false,
-      "query_name": "Alicja Lebek",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 2,
-          "played": 2,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_4g8cq2df",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "edwards imani taylor": {
-      "candidate_count": 0,
-      "identity_note": "No exact full-name candidate was found in the provider player directory.",
-      "looked_up_at_utc": "2026-11-29T07:47:31.514596+00:00",
-      "model_eligible": false,
-      "query_name": "Imani Edwards-Taylor",
-      "source": "Table Tennis API (DeveloperData)",
-      "status": "not_found"
-    },
-    "girlea maria": {
-      "country": "FIN",
-      "display_name": "Girlea Maria",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T07:47:37.733134+00:00",
-      "model_eligible": false,
-      "query_name": "Maria Girlea",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-28",
-          "lost": 2,
-          "played": 2,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_5ezx7wk8",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "josephina neumann": {
-      "country": "GER",
-      "display_name": "Neumann Josephina",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-25T01:50:42.079616+00:00",
-      "model_eligible": false,
-      "query_name": "Josephina Neumann",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_ktftde8a",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "WS",
-          "list": "youth",
-          "points": 2185,
-          "rank": 74,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "youth",
-          "points": 240,
-          "rank": 70,
-          "week": "2026-48"
-        }
-      ]
-    },
-    "eugenia sastre": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "sara tokic": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "scholz vivien": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "ana nikoiani": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "martine toftaker": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "anais salpin": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "lizaveta tsimashkova": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "eunseo kim": {
-      "country": "KOR",
-      "display_name": "Kim Eunseo",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-23T08:01:51.211028+00:00",
-      "model_eligible": false,
-      "query_name": "Eunseo Kim",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_xa99zr6h",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "choi nahyun": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "brito eva": {
-      "country": "DOM",
-      "display_name": "Brito Eva",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-23T08:02:15.949952+00:00",
-      "model_eligible": false,
-      "query_name": "Eva Brito",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_6tyt81tx",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "chasselin pauline": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "malamatenia papadimitriou": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "ayouba wahida": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "men shuohan": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "alice nilsson": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "clea de stoppeleire": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "carnovale miriam": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "davidov elinor": {
-      "country": "ISR",
-      "display_name": "Davidov Elinor",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-23T19:30:10.077138+00:00",
-      "model_eligible": false,
-      "query_name": "Elinor Davidov",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-23",
-          "last_match": "2026-11-23",
-          "lost": 1,
-          "played": 2,
-          "won": 1
-        },
-        {
-          "discipline": "XD",
-          "first_match": "2026-11-23",
-          "last_match": "2026-11-23",
-          "lost": 0,
-          "played": 1,
-          "won": 1
-        },
-        {
-          "discipline": "WD",
-          "first_match": "2026-11-23",
-          "last_match": "2026-11-23",
-          "lost": 1,
-          "played": 1,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_fjdzxtdb",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "ito yuan": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "choi haeeun": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "lyngsoe mille stoffregen": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "ioana singeorzan": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "coll silvia": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "plaian tania": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "huynh jade": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "joao monteiro": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "arpas samuel": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "kolodziejczyk maciej": {
-      "country": "AUT",
-      "display_name": "Kolodziejczyk Maciej",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-24T19:28:39.719534+00:00",
-      "model_eligible": false,
-      "query_name": "Maciej Kolodziejczyk",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "MS",
-          "first_match": "2026-11-23",
-          "last_match": "2026-11-24",
-          "lost": 0,
-          "played": 3,
-          "won": 3
-        },
-        {
-          "discipline": "XD",
-          "first_match": "2026-11-23",
-          "last_match": "2026-11-24",
-          "lost": 0,
-          "played": 2,
-          "won": 2
-        },
-        {
-          "discipline": "MD",
-          "first_match": "2026-11-23",
-          "last_match": "2026-11-24",
-          "lost": 1,
-          "played": 2,
-          "won": 1
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_4g3hfj0b",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "eitay shushan": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "allegro martin": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "de heras las rafael": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "miguel pantoja": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "daniil vitorski": {
-      "country": "BLR",
-      "display_name": "Vitorski Daniil",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-22T19:18:29.031733+00:00",
-      "model_eligible": false,
-      "query_name": "Daniil Vitorski",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_an6mkj91",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "niagol stoyanov": {
-      "country": "ITA",
-      "display_name": "Stoyanov Niagol",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-25T19:26:32.556494+00:00",
-      "model_eligible": false,
-      "query_name": "Niagol Stoyanov",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "MS",
-          "first_match": "2026-11-25",
-          "last_match": "2026-11-25",
-          "lost": 0,
-          "played": 2,
-          "won": 2
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_xzc7he1v",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "lovha mykhailo": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "kveton ondrej": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "jan mrugala": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "andrea puppo": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "dahlstrom noa": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "carlo rossi": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "lee seongmin": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "diego lillo": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "dessel mael van": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "juan perez": {
-      "country": "ESP",
-      "display_name": "Perez Juan",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-26T13:49:21.704981+00:00",
-      "model_eligible": false,
-      "query_name": "Juan Perez",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "MS",
-          "first_match": "2026-11-25",
-          "last_match": "2026-11-26",
-          "lost": 0,
-          "played": 3,
-          "won": 3
-        },
-        {
-          "discipline": "MD",
-          "first_match": "2026-11-25",
-          "last_match": "2026-11-25",
-          "lost": 1,
-          "played": 1,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_e4kbrs6d",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 459,
-          "rank": 39,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 484,
-          "rank": 76,
-          "week": "2026-48"
-        }
-      ]
-    },
-    "campino clement laine": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "kwan to yiu": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "albert vilardell": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "friis martin": {
-      "country": "SWE",
-      "display_name": "Friis Martin",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-23T01:46:22.661258+00:00",
-      "model_eligible": false,
-      "query_name": "Martin Friis",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_9wrb5ssc",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "XD",
-          "list": "senior",
-          "points": 240,
-          "rank": 62,
-          "week": "2026-47"
-        }
-      ]
-    },
-    "patryk zyworonek": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "akimali bakdaulet": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "havsteen johan": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "berzosa daniel": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "adam klajber": {
-      "country": "SVK",
-      "display_name": "Klajber Adam",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-28T07:43:31.903204+00:00",
-      "model_eligible": false,
-      "query_name": "Adam Klajber",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_0wd9pnsw",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "brard romain": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "andersen martin": {
-      "candidate_count": 0,
-      "identity_note": "No exact full-name candidate was found in the provider player directory.",
-      "looked_up_at_utc": "2026-11-22T19:18:40.815862+00:00",
-      "model_eligible": false,
-      "query_name": "Martin Andersen",
-      "source": "Table Tennis API (DeveloperData)",
-      "status": "not_found"
-    },
     "closset tom": {
-      "status": "queued_not_checked",
+      "country": "BEL",
+      "display_name": "Closset Tom",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-29T13:33:38.955072+00:00",
+      "model_eligible": false,
+      "query_name": "Tom Closset",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "MS",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-29",
+          "lost": 2,
+          "played": 3,
+          "won": 1
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_qv1aq80g",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
     },
     "bedoya sebastian": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "bergenblock william": {
-      "country": "SWE",
-      "display_name": "Bergenblock William",
+      "country": "COL",
+      "display_name": "Bedoya Sebastian",
       "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-28T07:43:44.221369+00:00",
+      "looked_up_at_utc": "2026-11-29T13:33:51.280576+00:00",
       "model_eligible": false,
-      "query_name": "William Bergenblock",
+      "query_name": "Sebastian Bedoya",
       "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_8g52pey2",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
+      "records_by_discipline": [
         {
           "discipline": "MS",
-          "list": "youth",
-          "points": 2645,
-          "rank": 62,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "youth",
-          "points": 945,
-          "rank": 24,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "youth",
-          "points": 945,
-          "rank": 25,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "youth",
-          "points": 1945,
-          "rank": 30,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "XD",
-          "list": "youth",
-          "points": 1000,
-          "rank": 71,
-          "week": "2026-48"
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-29",
+          "lost": 3,
+          "played": 3,
+          "won": 0
         }
-      ]
-    },
-    "loic stoll": {
-      "status": "queued_not_checked",
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_99fkfvte",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
     },
     "batix ylane": {
-      "status": "queued_not_checked",
+      "country": "CMR",
+      "display_name": "Batix Ylane",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-29T13:34:03.670738+00:00",
+      "model_eligible": false,
+      "query_name": "Ylane Batix",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "MS",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-29",
+          "lost": 3,
+          "played": 3,
+          "won": 0
+        },
+        {
+          "discipline": "MD",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-28",
+          "lost": 1,
+          "played": 1,
+          "won": 0
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_62xbz1yt",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
     },
     "mengel steffen": {
-      "status": "queued_not_checked",
+      "country": "GER",
+      "display_name": "Mengel Steffen",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-29T13:34:16.072589+00:00",
+      "model_eligible": false,
+      "query_name": "Steffen Mengel",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "MS",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-29",
+          "lost": 0,
+          "played": 3,
+          "won": 3
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_9t8k53qa",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
     },
     "carlos franco": {
-      "status": "queued_not_checked",
+      "country": "ESP",
+      "display_name": "Franco Carlos",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-29T13:34:28.490873+00:00",
+      "model_eligible": false,
+      "query_name": "Carlos Franco",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "MS",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-28",
+          "lost": 2,
+          "played": 2,
+          "won": 0
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_5dvfv55g",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
     },
     "francesco trevisan": {
       "status": "queued_not_checked",
@@ -936,18 +193,6 @@
           "week": "2026-47"
         }
       ]
-    },
-    "adegoke muizz": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "benno oehme": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
     },
     "hribar peter": {
       "country": null,
@@ -1181,6 +426,159 @@
       "model_eligible": false
     },
     "david szantosi": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "anais salpin": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "alexandra chiriacova": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "ivana malobabic": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "ainhoa cristobal": {
+      "country": "ESP",
+      "display_name": "Cristobal Ainhoa",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-29T01:48:28.092846+00:00",
+      "model_eligible": false,
+      "query_name": "Ainhoa Cristobal",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "WS",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-28",
+          "lost": 0,
+          "played": 2,
+          "won": 2
+        }
+      ],
+      "source": "Table Tennis API (DeveloperData)",
+      "source_player_id": "pl_nayang3s",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
+    },
+    "josephina neumann": {
+      "country": "GER",
+      "display_name": "Neumann Josephina",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-25T01:50:42.079616+00:00",
+      "model_eligible": false,
+      "query_name": "Josephina Neumann",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [],
+      "source": "Table Tennis API (DeveloperData)",
+      "source_player_id": "pl_ktftde8a",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": [
+        {
+          "discipline": "WS",
+          "list": "youth",
+          "points": 2185,
+          "rank": 74,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "WD",
+          "list": "youth",
+          "points": 240,
+          "rank": 70,
+          "week": "2026-48"
+        }
+      ]
+    },
+    "clea de stoppeleire": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "men shuohan": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "chasselin pauline": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "camila moscoso": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "chengzhu zhu": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "debora vivarelli": {
+      "country": "ITA",
+      "display_name": "Vivarelli Debora",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-29T01:48:03.310085+00:00",
+      "model_eligible": false,
+      "query_name": "Debora Vivarelli",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "WS",
+          "first_match": "2026-11-28",
+          "last_match": "2026-11-28",
+          "lost": 0,
+          "played": 1,
+          "won": 1
+        }
+      ],
+      "source": "Table Tennis API (DeveloperData)",
+      "source_player_id": "pl_wty6dzk5",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
+    },
+    "choi nahyun": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "ioana singeorzan": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "choi haeeun": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "magdalena sikorska": {
+      "status": "queued_not_checked",
+      "source": "Table Tennis API (DeveloperData)",
+      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
+      "model_eligible": false
+    },
+    "ito yuan": {
       "status": "queued_not_checked",
       "source": "Table Tennis API (DeveloperData)",
       "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
