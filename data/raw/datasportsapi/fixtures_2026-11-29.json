@@ -22290,7 +22290,7 @@
             "sport": "table-tennis",
             "stage": null,
             "stale": false,
-            "startTime": "2026-11-29T12:45:00.000Z",
+            "startTime": "2026-11-29T13:05:00.000Z",
             "status": {
               "code": 0,
               "description": "Not started",
@@ -24093,185 +24093,6 @@
             "attendance": null,
             "awarded": false,
             "away": {
-              "code": "K/W",
-              "id": 1621805,
-              "image": "https://cdn.datasportsapi.com/v2/teams/1621805/logo",
-              "name": "Kukulkova T / Wiltschkova D",
-              "shortName": null,
-              "slug": "kukulkova-t-wiltschkova-d"
-            },
-            "awayCurrentRanking": null,
-            "awayFirst": false,
-            "awayManager": null,
-            "awayMembers": [
-              {
-                "code": "KUK",
-                "id": 685141,
-                "image": "https://cdn.datasportsapi.com/v2/teams/685141/logo",
-                "name": "Kukulkova T.",
-                "shortName": null,
-                "slug": "kukulkova-tatiana"
-              },
-              {
-                "code": "WIL",
-                "id": 1431633,
-                "image": "https://cdn.datasportsapi.com/v2/teams/1431633/logo",
-                "name": "Wiltschkova D.",
-                "shortName": null,
-                "slug": "wiltschkova-dominika"
-              }
-            ],
-            "awayRanking": null,
-            "awayRecord": null,
-            "awayScore": {
-              "aggregated": null,
-              "current": null,
-              "errors": null,
-              "hits": null,
-              "innings": {},
-              "normalTime": null,
-              "penalties": null,
-              "periods": {},
-              "point": null,
-              "redCards": null,
-              "series": null,
-              "tieBreaks": {}
-            },
-            "awaySeed": null,
-            "battingSide": null,
-            "bonus": null,
-            "clock": null,
-            "currentBatterId": null,
-            "currentBowlerId": null,
-            "discipline": null,
-            "downAndDistance": null,
-            "durations": null,
-            "endTime": null,
-            "fightCard": null,
-            "fightDiscipline": null,
-            "fightResult": null,
-            "finalResultOnly": false,
-            "firstToServe": null,
-            "group": null,
-            "home": {
-              "code": "A/V",
-              "id": 1431643,
-              "image": "https://cdn.datasportsapi.com/v2/teams/1431643/logo",
-              "name": "Abraamian E / Voronina V",
-              "shortName": null,
-              "slug": "abraamian-e-voronina-v"
-            },
-            "homeCurrentRanking": null,
-            "homeManager": null,
-            "homeMembers": [
-              {
-                "code": "ABR",
-                "id": 649700,
-                "image": "https://cdn.datasportsapi.com/v2/teams/649700/logo",
-                "name": "Abraamian E.",
-                "shortName": null,
-                "slug": "abraamian-elizabet"
-              },
-              {
-                "code": "VOR",
-                "id": 1012174,
-                "image": "https://cdn.datasportsapi.com/v2/teams/1012174/logo",
-                "name": "Voronina V.",
-                "shortName": null,
-                "slug": "voronina-vlada"
-              }
-            ],
-            "homeRanking": null,
-            "homeRecord": null,
-            "homeScore": {
-              "aggregated": null,
-              "current": null,
-              "errors": null,
-              "hits": null,
-              "innings": {},
-              "normalTime": null,
-              "penalties": null,
-              "periods": {},
-              "point": null,
-              "redCards": null,
-              "series": null,
-              "tieBreaks": {}
-            },
-            "homeSeed": null,
-            "id": 1621806,
-            "inningState": null,
-            "league": {
-              "category": "International",
-              "country": null,
-              "id": 1612226,
-              "image": null,
-              "name": "Mixed Team World Cup, WD",
-              "priority": 0,
-              "slug": "mixed-team-world-cup-wd",
-              "sport": "table-tennis"
-            },
-            "levels": [],
-            "lineupsAvailable": null,
-            "lineupsConfirmed": null,
-            "matchFormat": null,
-            "matchesInTie": null,
-            "note": null,
-            "parentFixtureId": null,
-            "playerHeatmapAvailable": null,
-            "playerOfTheMatch": null,
-            "playerStatisticsAvailable": null,
-            "previousLegFixtureId": null,
-            "referee": null,
-            "round": null,
-            "season": {
-              "endYear": 2026,
-              "id": 1612227,
-              "name": "Mixed Team World Cup, WD 2026",
-              "startYear": 2026,
-              "year": "2026"
-            },
-            "servedFirst": null,
-            "serving": null,
-            "sport": "table-tennis",
-            "stage": null,
-            "stale": false,
-            "startTime": "2026-11-29T12:55:00.000Z",
-            "status": {
-              "code": 0,
-              "description": "Not started",
-              "finish": null,
-              "period": null,
-              "phase": "notstarted",
-              "type": "notstarted"
-            },
-            "surface": null,
-            "tier": null,
-            "tiesInRound": null,
-            "timeouts": null,
-            "toss": null,
-            "tvUmpire": null,
-            "umpires": null,
-            "varCheck": null,
-            "venue": {
-              "capacity": null,
-              "city": "Chengdu",
-              "country": {
-                "code": "CN",
-                "flag": "https://cdn.datasportsapi.com/v2/countries/CN/flag",
-                "name": "China"
-              },
-              "id": 1598962,
-              "name": "Table 3"
-            },
-            "winner": null,
-            "xgAvailable": null
-          },
-          {
-            "addedTime": null,
-            "aggregateWinner": null,
-            "attendance": null,
-            "awarded": false,
-            "away": {
               "code": "D/G",
               "id": 1620754,
               "image": "https://cdn.datasportsapi.com/v2/teams/1620754/logo",
@@ -24451,32 +24272,32 @@
             "attendance": null,
             "awarded": false,
             "away": {
-              "code": "S/S",
-              "id": 1012004,
-              "image": "https://cdn.datasportsapi.com/v2/teams/1012004/logo",
-              "name": "Samara E / Szocs B",
+              "code": "K/W",
+              "id": 1621805,
+              "image": "https://cdn.datasportsapi.com/v2/teams/1621805/logo",
+              "name": "Kukulkova T / Wiltschkova D",
               "shortName": null,
-              "slug": "samara-e-szocs-b"
+              "slug": "kukulkova-t-wiltschkova-d"
             },
             "awayCurrentRanking": null,
             "awayFirst": false,
             "awayManager": null,
             "awayMembers": [
               {
-                "code": "SAM",
-                "id": 685997,
-                "image": "https://cdn.datasportsapi.com/v2/teams/685997/logo",
-                "name": "Samara E.",
+                "code": "KUK",
+                "id": 685141,
+                "image": "https://cdn.datasportsapi.com/v2/teams/685141/logo",
+                "name": "Kukulkova T.",
                 "shortName": null,
-                "slug": "samara-elizabeta"
+                "slug": "kukulkova-tatiana"
               },
               {
-                "code": "SZO",
-                "id": 760257,
-                "image": "https://cdn.datasportsapi.com/v2/teams/760257/logo",
-                "name": "Szocs B.",
+                "code": "WIL",
+                "id": 1431633,
+                "image": "https://cdn.datasportsapi.com/v2/teams/1431633/logo",
+                "name": "Wiltschkova D.",
                 "shortName": null,
-                "slug": "szocs-bernadette"
+                "slug": "wiltschkova-dominika"
               }
             ],
             "awayRanking": null,
@@ -24512,31 +24333,31 @@
             "firstToServe": null,
             "group": null,
             "home": {
-              "code": "H/H",
-              "id": 1620753,
-              "image": "https://cdn.datasportsapi.com/v2/teams/1620753/logo",
-              "name": "Harimoto M / Hayata H",
+              "code": "A/V",
+              "id": 1431643,
+              "image": "https://cdn.datasportsapi.com/v2/teams/1431643/logo",
+              "name": "Abraamian E / Voronina V",
               "shortName": null,
-              "slug": "harimoto-m-hayata-h"
+              "slug": "abraamian-e-voronina-v"
             },
             "homeCurrentRanking": null,
             "homeManager": null,
             "homeMembers": [
               {
-                "code": "HAR",
-                "id": 787974,
-                "image": "https://cdn.datasportsapi.com/v2/teams/787974/logo",
-                "name": "Harimoto Miwa",
-                "shortName": "Harimoto M.",
-                "slug": "harimoto-miwa"
+                "code": "ABR",
+                "id": 649700,
+                "image": "https://cdn.datasportsapi.com/v2/teams/649700/logo",
+                "name": "Abraamian E.",
+                "shortName": null,
+                "slug": "abraamian-elizabet"
               },
               {
-                "code": "HAY",
-                "id": 760255,
-                "image": "https://cdn.datasportsapi.com/v2/teams/760255/logo",
-                "name": "Hayata H.",
-                "shortName": "Hayata H.",
-                "slug": "hayata-hina"
+                "code": "VOR",
+                "id": 1012174,
+                "image": "https://cdn.datasportsapi.com/v2/teams/1012174/logo",
+                "name": "Voronina V.",
+                "shortName": null,
+                "slug": "voronina-vlada"
               }
             ],
             "homeRanking": null,
@@ -24556,7 +24377,7 @@
               "tieBreaks": {}
             },
             "homeSeed": null,
-            "id": 1620749,
+            "id": 1621806,
             "inningState": null,
             "league": {
               "category": "International",
@@ -24593,7 +24414,7 @@
             "sport": "table-tennis",
             "stage": null,
             "stale": false,
-            "startTime": "2026-11-29T13:15:00.000Z",
+            "startTime": "2026-11-29T13:05:00.000Z",
             "status": {
               "code": 0,
               "description": "Not started",
@@ -24618,8 +24439,8 @@
                 "flag": "https://cdn.datasportsapi.com/v2/countries/CN/flag",
                 "name": "China"
               },
-              "id": 1598961,
-              "name": "Table 2"
+              "id": 1598962,
+              "name": "Table 3"
             },
             "winner": null,
             "xgAvailable": null
@@ -24802,6 +24623,189 @@
             },
             "winner": null,
             "xgAvailable": null
+          },
+          {
+            "addedTime": null,
+            "aggregateWinner": null,
+            "attendance": null,
+            "awarded": false,
+            "away": {
+              "code": "S/S",
+              "id": 1012004,
+              "image": "https://cdn.datasportsapi.com/v2/teams/1012004/logo",
+              "name": "Samara E / Szocs B",
+              "shortName": null,
+              "slug": "samara-e-szocs-b"
+            },
+            "awayCurrentRanking": null,
+            "awayFirst": false,
+            "awayManager": null,
+            "awayMembers": [
+              {
+                "code": "SAM",
+                "id": 685997,
+                "image": "https://cdn.datasportsapi.com/v2/teams/685997/logo",
+                "name": "Samara E.",
+                "shortName": null,
+                "slug": "samara-elizabeta"
+              },
+              {
+                "code": "SZO",
+                "id": 760257,
+                "image": "https://cdn.datasportsapi.com/v2/teams/760257/logo",
+                "name": "Szocs B.",
+                "shortName": null,
+                "slug": "szocs-bernadette"
+              }
+            ],
+            "awayRanking": null,
+            "awayRecord": null,
+            "awayScore": {
+              "aggregated": null,
+              "current": 1,
+              "errors": null,
+              "hits": null,
+              "innings": {},
+              "normalTime": 1,
+              "penalties": null,
+              "periods": {
+                "period2": 4
+              },
+              "point": null,
+              "redCards": null,
+              "series": null,
+              "tieBreaks": {}
+            },
+            "awaySeed": null,
+            "battingSide": null,
+            "bonus": null,
+            "clock": null,
+            "currentBatterId": null,
+            "currentBowlerId": null,
+            "discipline": null,
+            "downAndDistance": null,
+            "durations": null,
+            "endTime": null,
+            "fightCard": null,
+            "fightDiscipline": null,
+            "fightResult": null,
+            "finalResultOnly": false,
+            "firstToServe": null,
+            "group": null,
+            "home": {
+              "code": "H/H",
+              "id": 1620753,
+              "image": "https://cdn.datasportsapi.com/v2/teams/1620753/logo",
+              "name": "Harimoto M / Hayata H",
+              "shortName": null,
+              "slug": "harimoto-m-hayata-h"
+            },
+            "homeCurrentRanking": null,
+            "homeManager": null,
+            "homeMembers": [
+              {
+                "code": "HAR",
+                "id": 787974,
+                "image": "https://cdn.datasportsapi.com/v2/teams/787974/logo",
+                "name": "Harimoto Miwa",
+                "shortName": "Harimoto M.",
+                "slug": "harimoto-miwa"
+              },
+              {
+                "code": "HAY",
+                "id": 760255,
+                "image": "https://cdn.datasportsapi.com/v2/teams/760255/logo",
+                "name": "Hayata H.",
+                "shortName": "Hayata H.",
+                "slug": "hayata-hina"
+              }
+            ],
+            "homeRanking": null,
+            "homeRecord": null,
+            "homeScore": {
+              "aggregated": null,
+              "current": 1,
+              "errors": null,
+              "hits": null,
+              "innings": {},
+              "normalTime": 1,
+              "penalties": null,
+              "periods": {
+                "period2": 11
+              },
+              "point": null,
+              "redCards": null,
+              "series": null,
+              "tieBreaks": {}
+            },
+            "homeSeed": null,
+            "id": 1620749,
+            "inningState": null,
+            "league": {
+              "category": "International",
+              "country": null,
+              "id": 1612226,
+              "image": null,
+              "name": "Mixed Team World Cup, WD",
+              "priority": 0,
+              "slug": "mixed-team-world-cup-wd",
+              "sport": "table-tennis"
+            },
+            "levels": [],
+            "lineupsAvailable": null,
+            "lineupsConfirmed": null,
+            "matchFormat": null,
+            "matchesInTie": null,
+            "note": null,
+            "parentFixtureId": null,
+            "playerHeatmapAvailable": null,
+            "playerOfTheMatch": null,
+            "playerStatisticsAvailable": null,
+            "previousLegFixtureId": null,
+            "referee": null,
+            "round": null,
+            "season": {
+              "endYear": 2026,
+              "id": 1612227,
+              "name": "Mixed Team World Cup, WD 2026",
+              "startYear": 2026,
+              "year": "2026"
+            },
+            "servedFirst": null,
+            "serving": null,
+            "sport": "table-tennis",
+            "stage": null,
+            "stale": false,
+            "startTime": "2026-11-29T13:30:00.000Z",
+            "status": {
+              "code": 100,
+              "description": "Ended",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
+            },
+            "surface": null,
+            "tier": null,
+            "tiesInRound": null,
+            "timeouts": null,
+            "toss": null,
+            "tvUmpire": null,
+            "umpires": null,
+            "varCheck": null,
+            "venue": {
+              "capacity": null,
+              "city": "Chengdu",
+              "country": {
+                "code": "CN",
+                "flag": "https://cdn.datasportsapi.com/v2/countries/CN/flag",
+                "name": "China"
+              },
+              "id": 1598961,
+              "name": "Table 2"
+            },
+            "winner": "draw",
+            "xgAvailable": null
           }
         ],
         "meta": {
@@ -24810,12 +24814,12 @@
           "date": "2026-11-29",
           "hasNextPage": true,
           "leagueCount": 10,
-          "nextCursor": "5QfFgEKYvvq8t-0Z53fX4x58",
+          "nextCursor": "4uvQKXG8qo8jOP-iwRRdKXIU",
           "page": 0,
           "sport": "table-tennis"
         }
       },
-      "sha256": "c7102d14b28a11d446e384c9c78d2ae83490df8c78cba65a3535efb167e46bf2"
+      "sha256": "f9205da994241c6f7b6309cea7f907b0c75ed0865f94efea3e78097ae3cdc1c7"
     },
     {
       "page": 1,
@@ -66812,7 +66816,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 2,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -66821,7 +66825,7 @@
               "periods": {
                 "period1": 12,
                 "period2": 14,
-                "period3": 10
+                "period3": 16
               },
               "point": null,
               "redCards": null,
@@ -66868,7 +66872,7 @@
               "periods": {
                 "period1": 10,
                 "period2": 12,
-                "period3": 10
+                "period3": 14
               },
               "point": null,
               "redCards": null,
@@ -66910,15 +66914,15 @@
             "serving": null,
             "sport": "table-tennis",
             "stage": null,
-            "stale": true,
+            "stale": false,
             "startTime": "2026-11-29T20:35:00.000Z",
             "status": {
-              "code": 10,
-              "description": "3rd set",
-              "finish": null,
-              "period": "period3",
-              "phase": "inprogress",
-              "type": "inprogress"
+              "code": 94,
+              "description": "Coverage canceled",
+              "finish": "regular",
+              "period": null,
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -66929,7 +66933,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "away",
             "xgAvailable": null
           },
           {
@@ -104307,19 +104311,13 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 2,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
-              "periods": {
-                "period1": 10,
-                "period2": 10,
-                "period3": 10,
-                "period4": 7,
-                "period5": 8
-              },
+              "periods": {},
               "point": null,
               "redCards": null,
               "series": null,
@@ -104356,19 +104354,13 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 3,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
-              "periods": {
-                "period1": 12,
-                "period2": 3,
-                "period3": 9,
-                "period4": 11,
-                "period5": 11
-              },
+              "periods": {},
               "point": null,
               "redCards": null,
               "series": null,
@@ -190510,16 +190502,13 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 2,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
-              "periods": {
-                "period1": 11,
-                "period2": 11
-              },
+              "periods": {},
               "point": null,
               "redCards": null,
               "series": null,
@@ -190562,10 +190551,7 @@
               "innings": {},
               "normalTime": null,
               "penalties": null,
-              "periods": {
-                "period1": 5,
-                "period2": 4
-              },
+              "periods": {},
               "point": null,
               "redCards": null,
               "series": null,
@@ -190631,7 +190617,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": "away",
+            "winner": null,
             "xgAvailable": null
           },
           {
@@ -196564,8 +196550,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "09dd1bc1054a350313494c79c602831e324b352b4410eab29b394061a911d912"
+      "sha256": "a232341583fe1f48029e1efc5b6217b992f7b95cb07f9d1d20b3fca0bd8d20cc"
     }
   ],
-  "retrieved_at": "2026-11-30T01:50:27.790357+00:00"
+  "retrieved_at": "2026-11-30T08:06:33.614234+00:00"
 }
