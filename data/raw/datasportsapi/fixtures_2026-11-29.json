@@ -18809,11 +18809,11 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": null,
+              "current": 1,
               "errors": null,
               "hits": null,
               "innings": {},
-              "normalTime": null,
+              "normalTime": 1,
               "penalties": null,
               "periods": {},
               "point": null,
@@ -18869,11 +18869,11 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": null,
+              "current": 2,
               "errors": null,
               "hits": null,
               "innings": {},
-              "normalTime": null,
+              "normalTime": 2,
               "penalties": null,
               "periods": {},
               "point": null,
@@ -18921,12 +18921,12 @@
             "stale": false,
             "startTime": "2026-11-29T05:00:00.000Z",
             "status": {
-              "code": 0,
-              "description": "Not started",
-              "finish": null,
+              "code": 100,
+              "description": "Ended",
+              "finish": "regular",
               "period": null,
-              "phase": "notstarted",
-              "type": "notstarted"
+              "phase": "finished",
+              "type": "finished"
             },
             "surface": null,
             "tier": null,
@@ -18937,7 +18937,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "home",
             "xgAvailable": null
           },
           {
@@ -24814,12 +24814,12 @@
           "date": "2026-11-29",
           "hasNextPage": true,
           "leagueCount": 10,
-          "nextCursor": "4uvQKXG8qo8jOP-iwRRdKXIU",
+          "nextCursor": "bL4fAuIr-WAoEIaxcemABhFr",
           "page": 0,
           "sport": "table-tennis"
         }
       },
-      "sha256": "f9205da994241c6f7b6309cea7f907b0c75ed0865f94efea3e78097ae3cdc1c7"
+      "sha256": "6d3e1a392091df0fdce39b672a12f7d50dc82e975dec267f21f22b833eac823e"
     },
     {
       "page": 1,
@@ -190502,13 +190502,17 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 2,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
-              "periods": {},
+              "periods": {
+                "period1": 11,
+                "period2": 11,
+                "period3": 0
+              },
               "point": null,
               "redCards": null,
               "series": null,
@@ -190551,7 +190555,11 @@
               "innings": {},
               "normalTime": null,
               "penalties": null,
-              "periods": {},
+              "periods": {
+                "period1": 5,
+                "period2": 4,
+                "period3": 0
+              },
               "point": null,
               "redCards": null,
               "series": null,
@@ -190617,7 +190625,7 @@
             "umpires": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "away",
             "xgAvailable": null
           },
           {
@@ -196550,8 +196558,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "a232341583fe1f48029e1efc5b6217b992f7b95cb07f9d1d20b3fca0bd8d20cc"
+      "sha256": "e03a08f599829ac9a698be37c02ca173199de8ee58368ed37b1147e03cfe2c27"
     }
   ],
-  "retrieved_at": "2026-11-30T08:06:33.614234+00:00"
+  "retrieved_at": "2026-11-30T13:51:33.330726+00:00"
 }
