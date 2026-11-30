@@ -166442,8 +166442,8 @@
               "code": "OLE",
               "id": 630632,
               "image": "https://cdn.datasportsapi.com/v2/teams/630632/logo",
-              "name": "Rodin Oleksii",
-              "shortName": "Oleksii R",
+              "name": "Oleksii Rodin",
+              "shortName": "O. Rodin",
               "slug": "rodin-oleksii"
             },
             "awayCurrentRanking": null,
@@ -168381,8 +168381,8 @@
               "code": "OLE",
               "id": 630632,
               "image": "https://cdn.datasportsapi.com/v2/teams/630632/logo",
-              "name": "Rodin Oleksii",
-              "shortName": "Oleksii R",
+              "name": "Oleksii Rodin",
+              "shortName": "O. Rodin",
               "slug": "rodin-oleksii"
             },
             "awayCurrentRanking": null,
@@ -170619,8 +170619,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "d872a13eeb15f4bdbdc4d4884506ed1e546a381900d1dc9d10bf8909079a6c9c"
+      "sha256": "0b74aba6e5e417bc44c6dcf483a5fe76478f03dc48628140dcbcf3bb663a2d42"
     }
   ],
-  "retrieved_at": "2026-11-29T19:23:59.671849+00:00"
+  "retrieved_at": "2026-11-30T01:50:12.901280+00:00"
 }
