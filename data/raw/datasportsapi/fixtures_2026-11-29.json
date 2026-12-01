@@ -25116,12 +25116,12 @@
           "date": "2026-11-29",
           "hasNextPage": true,
           "leagueCount": 10,
-          "nextCursor": "JCSfH-y3eNXrPeXfFxBbxEOV",
+          "nextCursor": "Jgtyq8PPwde-L4D6Xx22Jvy0",
           "page": 0,
           "sport": "table-tennis"
         }
       },
-      "sha256": "d4eb4ef1cdfa973b3e0dd5861f43d7f8be790951a09b2628a40adb1e0867bd75"
+      "sha256": "153802b6f27d331411dcf57912bde85c69064c39dc58e7a7763c76cd9aec5f26"
     },
     {
       "page": 1,
@@ -104613,13 +104613,19 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 2,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
-              "periods": {},
+              "periods": {
+                "period1": 10,
+                "period2": 11,
+                "period3": 12,
+                "period4": 7,
+                "period5": 8
+              },
               "point": null,
               "redCards": null,
               "series": null,
@@ -104656,13 +104662,19 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 0,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
-              "periods": {},
+              "periods": {
+                "period1": 12,
+                "period2": 3,
+                "period3": 10,
+                "period4": 11,
+                "period5": 11
+              },
               "point": null,
               "redCards": null,
               "series": null,
@@ -196860,8 +196872,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "e03a08f599829ac9a698be37c02ca173199de8ee58368ed37b1147e03cfe2c27"
+      "sha256": "18033bd3b35a72844b29b2bd345b858aeae1023bd8499baf89e1870ae50b8518"
     }
   ],
-  "retrieved_at": "2026-12-01T02:25:55.374036+00:00"
+  "retrieved_at": "2026-12-01T08:56:48.600859+00:00"
 }

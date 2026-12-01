@@ -700,10 +700,63 @@
       ]
     },
     "bardet lilian": {
-      "status": "queued_not_checked",
+      "country": "FRA",
+      "display_name": "Bardet Lilian",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-12-01T09:03:20.837520+00:00",
+      "model_eligible": false,
+      "query_name": "Lilian Bardet",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "MD",
+          "first_match": "2026-11-30",
+          "last_match": "2026-11-30",
+          "lost": 0,
+          "played": 1,
+          "won": 1
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_61mzmft4",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": [
+        {
+          "discipline": "MS",
+          "list": "senior",
+          "points": 342,
+          "rank": 100,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 360,
+          "rank": 43,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 290,
+          "rank": 53,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 180,
+          "rank": 73,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 900,
+          "rank": 40,
+          "week": "2026-48"
+        }
+      ]
     },
     "abiodun tiago": {
       "country": "POR",
@@ -758,10 +811,18 @@
       ]
     },
     "kulczycki samuel": {
-      "status": "queued_not_checked",
+      "country": "POL",
+      "display_name": "Kulczycki Samuel",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-12-01T09:03:33.007671+00:00",
+      "model_eligible": false,
+      "query_name": "Samuel Kulczycki",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_8a7j929n",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
     },
     "mengel steffen": {
       "country": "GER",
@@ -832,22 +893,161 @@
       ]
     },
     "gomez gustavo": {
-      "status": "queued_not_checked",
+      "country": "CHI",
+      "display_name": "Gomez Gustavo",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-12-01T09:03:45.417481+00:00",
+      "model_eligible": false,
+      "query_name": "Gustavo Gomez",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "MS",
+          "first_match": "2026-11-30",
+          "last_match": "2026-11-30",
+          "lost": 0,
+          "played": 1,
+          "won": 1
+        },
+        {
+          "discipline": "MD",
+          "first_match": "2026-11-30",
+          "last_match": "2026-11-30",
+          "lost": 0,
+          "played": 1,
+          "won": 1
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_165p32b5",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": [
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 1505,
+          "rank": 12,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 1505,
+          "rank": 26,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "XD",
+          "list": "senior",
+          "points": 1200,
+          "rank": 15,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "XD",
+          "list": "senior",
+          "points": 1200,
+          "rank": 32,
+          "week": "2026-48"
+        }
+      ]
     },
     "dyjas jakub": {
-      "status": "queued_not_checked",
+      "country": "POL",
+      "display_name": "Dyjas Jakub",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-12-01T09:03:57.831882+00:00",
+      "model_eligible": false,
+      "query_name": "Jakub Dyjas",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "MS",
+          "first_match": "2026-11-30",
+          "last_match": "2026-11-30",
+          "lost": 0,
+          "played": 1,
+          "won": 1
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_abhx5m4g",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
     },
     "de leo nodrest": {
-      "status": "queued_not_checked",
+      "country": "FRA",
+      "display_name": "De Nodrest Leo",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-12-01T09:04:10.212486+00:00",
+      "model_eligible": false,
+      "query_name": "Leo de Nodrest",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "MS",
+          "first_match": "2026-11-30",
+          "last_match": "2026-11-30",
+          "lost": 0,
+          "played": 1,
+          "won": 1
+        },
+        {
+          "discipline": "MD",
+          "first_match": "2026-11-30",
+          "last_match": "2026-11-30",
+          "lost": 0,
+          "played": 1,
+          "won": 1
+        }
+      ],
       "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
+      "source_player_id": "pl_8y1q5q1n",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": [
+        {
+          "discipline": "MS",
+          "list": "senior",
+          "points": 580,
+          "rank": 64,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 564,
+          "rank": 30,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 360,
+          "rank": 43,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 125,
+          "rank": 94,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 1100,
+          "rank": 30,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "XD",
+          "list": "senior",
+          "points": 286,
+          "rank": 47,
+          "week": "2026-48"
+        }
+      ]
     },
     "kay stumper": {
       "status": "queued_not_checked",
