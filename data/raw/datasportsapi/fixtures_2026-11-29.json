@@ -25116,12 +25116,12 @@
           "date": "2026-11-29",
           "hasNextPage": true,
           "leagueCount": 10,
-          "nextCursor": "Jgtyq8PPwde-L4D6Xx22Jvy0",
+          "nextCursor": "Es3R05Xmqj_4eF7e7_a3pSLX",
           "page": 0,
           "sport": "table-tennis"
         }
       },
-      "sha256": "153802b6f27d331411dcf57912bde85c69064c39dc58e7a7763c76cd9aec5f26"
+      "sha256": "169f903f890fcaf0087d2df20b97123e3201d0ac7f7e2461cac39afe0aaf98f0"
     },
     {
       "page": 1,
@@ -196875,5 +196875,5 @@
       "sha256": "18033bd3b35a72844b29b2bd345b858aeae1023bd8499baf89e1870ae50b8518"
     }
   ],
-  "retrieved_at": "2026-12-01T08:56:48.600859+00:00"
+  "retrieved_at": "2026-12-01T14:34:20.861216+00:00"
 }

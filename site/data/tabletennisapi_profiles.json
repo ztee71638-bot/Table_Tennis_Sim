@@ -1,35 +1,64 @@
 {
   "profiles": {
-    "aleksandra michalak": {
-      "country": "POL",
-      "display_name": "Michalak Aleksandra",
+    "kim seongjin": {
+      "country": "KOR",
+      "display_name": "Kim Seongjin",
       "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-30T13:57:29.121834+00:00",
+      "looked_up_at_utc": "2026-11-25T13:50:41.961622+00:00",
       "model_eligible": false,
-      "query_name": "Aleksandra Michalak",
+      "query_name": "Seongjin Kim",
       "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
       "records_by_discipline": [
         {
           "discipline": "XD",
-          "first_match": "2026-11-30",
-          "last_match": "2026-11-30",
-          "lost": 1,
-          "played": 1,
-          "won": 0
+          "first_match": "2026-11-24",
+          "last_match": "2026-11-25",
+          "lost": 0,
+          "played": 2,
+          "won": 2
         },
         {
           "discipline": "WD",
-          "first_match": "2026-11-30",
-          "last_match": "2026-11-30",
+          "first_match": "2026-11-25",
+          "last_match": "2026-11-25",
           "lost": 0,
           "played": 1,
           "won": 1
         }
       ],
       "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_rdbr79xs",
+      "source_player_id": "pl_0vty9c3r",
       "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
+      "world_ranks": [
+        {
+          "discipline": "WS",
+          "list": "senior",
+          "points": 530,
+          "rank": 69,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "WD",
+          "list": "senior",
+          "points": 470,
+          "rank": 44,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "WD",
+          "list": "senior",
+          "points": 125,
+          "rank": 99,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "WD",
+          "list": "senior",
+          "points": 620,
+          "rank": 65,
+          "week": "2026-48"
+        }
+      ]
     },
     "chengzhu zhu": {
       "country": "HKG",
@@ -61,6 +90,106 @@
       "source_player_id": "pl_g63c2yjk",
       "status": "exact_name_match_identity_unverified",
       "world_ranks": []
+    },
+    "lee seungeun": {
+      "country": "KOR",
+      "display_name": "Lee Seungeun",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-26T01:50:12.071461+00:00",
+      "model_eligible": false,
+      "query_name": "Seungeun Lee",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "WS",
+          "first_match": "2026-11-25",
+          "last_match": "2026-11-25",
+          "lost": 0,
+          "played": 1,
+          "won": 1
+        },
+        {
+          "discipline": "WD",
+          "first_match": "2026-11-25",
+          "last_match": "2026-11-25",
+          "lost": 1,
+          "played": 1,
+          "won": 0
+        }
+      ],
+      "source": "Table Tennis API (DeveloperData)",
+      "source_player_id": "pl_eekjnajm",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": [
+        {
+          "discipline": "WD",
+          "list": "senior",
+          "points": 125,
+          "rank": 100,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "WD",
+          "list": "youth",
+          "points": 900,
+          "rank": 71,
+          "week": "2026-48"
+        }
+      ]
+    },
+    "alexandra chiriacova": {
+      "country": "MDA",
+      "display_name": "Chiriacova Alexandra",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-11-30T13:56:39.610691+00:00",
+      "model_eligible": false,
+      "query_name": "Alexandra Chiriacova",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "XD",
+          "first_match": "2026-11-30",
+          "last_match": "2026-11-30",
+          "lost": 0,
+          "played": 1,
+          "won": 1
+        },
+        {
+          "discipline": "WS",
+          "first_match": "2026-11-29",
+          "last_match": "2026-11-29",
+          "lost": 0,
+          "played": 1,
+          "won": 1
+        },
+        {
+          "discipline": "WD",
+          "first_match": "2026-11-29",
+          "last_match": "2026-11-29",
+          "lost": 1,
+          "played": 1,
+          "won": 0
+        }
+      ],
+      "source": "Table Tennis API (DeveloperData)",
+      "source_player_id": "pl_z8esy41m",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
+    },
+    "2005 daeun lee": {
+      "candidate_count": 4,
+      "candidate_names": [
+        "Lee Daeun",
+        "Lee Daeun",
+        "Lee Daeun",
+        "Park Daeun"
+      ],
+      "identity_note": "Multiple possible provider players; no profile attached.",
+      "looked_up_at_utc": "2026-11-26T07:52:38.860713+00:00",
+      "model_eligible": false,
+      "query_name": "Daeun (2005) Lee",
+      "source": "Table Tennis API (DeveloperData)",
+      "status": "ambiguous"
     },
     "gaia monfardini": {
       "country": "ITA",
@@ -122,80 +251,6 @@
         }
       ]
     },
-    "mende rin": {
-      "country": "JPN",
-      "display_name": "Mende Rin",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-26T01:49:59.744583+00:00",
-      "model_eligible": false,
-      "query_name": "Rin Mende",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-25",
-          "last_match": "2026-11-25",
-          "lost": 0,
-          "played": 1,
-          "won": 1
-        },
-        {
-          "discipline": "WD",
-          "first_match": "2026-11-25",
-          "last_match": "2026-11-25",
-          "lost": 1,
-          "played": 1,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_yedsvj7g",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "WS",
-          "list": "senior",
-          "points": 379,
-          "rank": 91,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "senior",
-          "points": 250,
-          "rank": 68,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "senior",
-          "points": 250,
-          "rank": 69,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "senior",
-          "points": 590,
-          "rank": 69,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WS",
-          "list": "youth",
-          "points": 1895,
-          "rank": 87,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "youth",
-          "points": 2950,
-          "rank": 25,
-          "week": "2026-48"
-        }
-      ]
-    },
     "giorgia piccolin": {
       "country": "ITA",
       "display_name": "Piccolin Giorgia",
@@ -234,66 +289,6 @@
         }
       ]
     },
-    "akasheva zauresh": {
-      "country": "KAZ",
-      "display_name": "Akasheva Zauresh",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-30T13:57:04.306546+00:00",
-      "model_eligible": false,
-      "query_name": "Zauresh Akasheva",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "XD",
-          "first_match": "2026-11-30",
-          "last_match": "2026-11-30",
-          "lost": 1,
-          "played": 1,
-          "won": 0
-        },
-        {
-          "discipline": "WD",
-          "first_match": "2026-11-30",
-          "last_match": "2026-11-30",
-          "lost": 1,
-          "played": 1,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_s1fg4ck2",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "josephina neumann": {
-      "country": "GER",
-      "display_name": "Neumann Josephina",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-25T01:50:42.079616+00:00",
-      "model_eligible": false,
-      "query_name": "Josephina Neumann",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_ktftde8a",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "WS",
-          "list": "youth",
-          "points": 2185,
-          "rank": 74,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "youth",
-          "points": 240,
-          "rank": 70,
-          "week": "2026-48"
-        }
-      ]
-    },
     "camille lutz": {
       "country": "FRA",
       "display_name": "Lutz Camille",
@@ -323,506 +318,103 @@
         }
       ]
     },
-    "chien chuan tung": {
-      "country": "TPE",
-      "display_name": "Chien Tung-Chuan",
+    "freitas marcos": {
+      "country": "POR",
+      "display_name": "Freitas Marcos",
       "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-30T01:55:16.833152+00:00",
+      "looked_up_at_utc": "2026-12-01T14:38:31.464070+00:00",
       "model_eligible": false,
-      "query_name": "Tung-Chuan Chien",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_bbsjthpn",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "WS",
-          "list": "senior",
-          "points": 705,
-          "rank": 52,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "senior",
-          "points": 1865,
-          "rank": 9,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "senior",
-          "points": 1865,
-          "rank": 20,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "XD",
-          "list": "senior",
-          "points": 158,
-          "rank": 86,
-          "week": "2026-48"
-        }
-      ]
-    },
-    "lee seungeun": {
-      "country": "KOR",
-      "display_name": "Lee Seungeun",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-26T01:50:12.071461+00:00",
-      "model_eligible": false,
-      "query_name": "Seungeun Lee",
+      "query_name": "Marcos Freitas",
       "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
       "records_by_discipline": [
         {
-          "discipline": "WS",
-          "first_match": "2026-11-25",
-          "last_match": "2026-11-25",
+          "discipline": "MS",
+          "first_match": "2026-11-30",
+          "last_match": "2026-12-01",
           "lost": 0,
-          "played": 1,
-          "won": 1
-        },
-        {
-          "discipline": "WD",
-          "first_match": "2026-11-25",
-          "last_match": "2026-11-25",
-          "lost": 1,
-          "played": 1,
-          "won": 0
+          "played": 2,
+          "won": 2
         }
       ],
       "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_eekjnajm",
+      "source_player_id": "pl_sh9zm9m1",
       "status": "exact_name_match_identity_unverified",
       "world_ranks": [
         {
-          "discipline": "WD",
+          "discipline": "MS",
           "list": "senior",
-          "points": 125,
-          "rank": 100,
+          "points": 477,
+          "rank": 75,
           "week": "2026-48"
         },
         {
-          "discipline": "WD",
-          "list": "youth",
-          "points": 900,
+          "discipline": "MD",
+          "list": "senior",
+          "points": 495,
+          "rank": 33,
+          "week": "2026-48"
+        },
+        {
+          "discipline": "MD",
+          "list": "senior",
+          "points": 495,
           "rank": 71,
           "week": "2026-48"
         }
       ]
     },
-    "2005 daeun lee": {
-      "candidate_count": 4,
-      "candidate_names": [
-        "Lee Daeun",
-        "Lee Daeun",
-        "Lee Daeun",
-        "Park Daeun"
-      ],
-      "identity_note": "Multiple possible provider players; no profile attached.",
-      "looked_up_at_utc": "2026-11-26T07:52:38.860713+00:00",
-      "model_eligible": false,
-      "query_name": "Daeun (2005) Lee",
-      "source": "Table Tennis API (DeveloperData)",
-      "status": "ambiguous"
-    },
-    "ito yuan": {
-      "country": "JPN",
-      "display_name": "Ito Yuan",
+    "luka mladenovic": {
+      "country": "LUX",
+      "display_name": "Mladenovic Luka",
       "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-30T01:55:29.225848+00:00",
+      "looked_up_at_utc": "2026-12-01T14:38:43.760140+00:00",
       "model_eligible": false,
-      "query_name": "Yuan Ito",
+      "query_name": "Luka Mladenovic",
       "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
       "records_by_discipline": [
         {
-          "discipline": "WS",
-          "first_match": "2026-11-29",
-          "last_match": "2026-11-29",
+          "discipline": "MS",
+          "first_match": "2026-11-30",
+          "last_match": "2026-12-01",
           "lost": 0,
           "played": 2,
           "won": 2
         },
         {
-          "discipline": "WD",
-          "first_match": "2026-11-29",
-          "last_match": "2026-11-29",
-          "lost": 0,
-          "played": 1,
-          "won": 1
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_xy4vwpbk",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "bogdanowicz natalia": {
-      "country": "POL",
-      "display_name": "Bogdanowicz Natalia",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-30T08:11:28.413493+00:00",
-      "model_eligible": false,
-      "query_name": "Natalia Bogdanowicz",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "XD",
-          "first_match": "2026-11-29",
-          "last_match": "2026-11-29",
-          "lost": 1,
-          "played": 1,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_fvpmq33r",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "WS",
-          "list": "youth",
-          "points": 2450,
-          "rank": 63,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "youth",
-          "points": 1020,
-          "rank": 20,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "youth",
-          "points": 1055,
-          "rank": 61,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "XD",
-          "list": "youth",
-          "points": 945,
-          "rank": 87,
-          "week": "2026-48"
-        }
-      ]
-    },
-    "alexandra chiriacova": {
-      "country": "MDA",
-      "display_name": "Chiriacova Alexandra",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-30T13:56:39.610691+00:00",
-      "model_eligible": false,
-      "query_name": "Alexandra Chiriacova",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "XD",
+          "discipline": "MD",
           "first_match": "2026-11-30",
-          "last_match": "2026-11-30",
-          "lost": 0,
-          "played": 1,
-          "won": 1
-        },
-        {
-          "discipline": "WS",
-          "first_match": "2026-11-29",
-          "last_match": "2026-11-29",
-          "lost": 0,
-          "played": 1,
-          "won": 1
-        },
-        {
-          "discipline": "WD",
-          "first_match": "2026-11-29",
-          "last_match": "2026-11-29",
+          "last_match": "2026-12-01",
           "lost": 1,
-          "played": 1,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_z8esy41m",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "kim seongjin": {
-      "country": "KOR",
-      "display_name": "Kim Seongjin",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-25T13:50:41.961622+00:00",
-      "model_eligible": false,
-      "query_name": "Seongjin Kim",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "XD",
-          "first_match": "2026-11-24",
-          "last_match": "2026-11-25",
-          "lost": 0,
           "played": 2,
-          "won": 2
-        },
-        {
-          "discipline": "WD",
-          "first_match": "2026-11-25",
-          "last_match": "2026-11-25",
-          "lost": 0,
-          "played": 1,
           "won": 1
         }
       ],
       "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_0vty9c3r",
+      "source_player_id": "pl_wrgqc48r",
       "status": "exact_name_match_identity_unverified",
       "world_ranks": [
         {
-          "discipline": "WS",
-          "list": "senior",
-          "points": 530,
-          "rank": 69,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "senior",
-          "points": 470,
-          "rank": 44,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "senior",
-          "points": 125,
-          "rank": 99,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "WD",
-          "list": "senior",
-          "points": 620,
-          "rank": 65,
-          "week": "2026-48"
-        }
-      ]
-    },
-    "krzysiek paulina": {
-      "country": "POL",
-      "display_name": "Krzysiek Paulina",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-12-01T02:31:46.818371+00:00",
-      "model_eligible": false,
-      "query_name": "Paulina Krzysiek",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_svgttqm0",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "alexis kouraichi": {
-      "country": "FRA",
-      "display_name": "Kouraichi Alexis",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-12-01T02:31:59.217717+00:00",
-      "model_eligible": false,
-      "query_name": "Alexis Kouraichi",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "MS",
-          "first_match": "2026-11-30",
-          "last_match": "2026-11-30",
-          "lost": 0,
-          "played": 1,
-          "won": 1
-        },
-        {
           "discipline": "MD",
-          "first_match": "2026-11-30",
-          "last_match": "2026-11-30",
-          "lost": 1,
-          "played": 1,
-          "won": 0
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_a0jemzkx",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "deni kozul": {
-      "country": "SLO",
-      "display_name": "Kozul Deni",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-12-01T02:32:11.657504+00:00",
-      "model_eligible": false,
-      "query_name": "Deni Kozul",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "MS",
-          "first_match": "2026-11-30",
-          "last_match": "2026-11-30",
-          "lost": 0,
-          "played": 1,
-          "won": 1
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_z32r939g",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "MS",
           "list": "senior",
-          "points": 541,
-          "rank": 69,
+          "points": 301,
+          "rank": 52,
           "week": "2026-48"
         },
         {
           "discipline": "MD",
           "list": "senior",
-          "points": 577,
-          "rank": 28,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 592,
-          "rank": 61,
-          "week": "2026-48"
-        }
-      ]
-    },
-    "bardet lilian": {
-      "country": "FRA",
-      "display_name": "Bardet Lilian",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-12-01T09:03:20.837520+00:00",
-      "model_eligible": false,
-      "query_name": "Lilian Bardet",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "MD",
-          "first_match": "2026-11-30",
-          "last_match": "2026-11-30",
-          "lost": 0,
-          "played": 1,
-          "won": 1
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_61mzmft4",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "MS",
-          "list": "senior",
-          "points": 342,
-          "rank": 100,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 360,
-          "rank": 43,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 290,
-          "rank": 53,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 180,
-          "rank": 73,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 900,
-          "rank": 40,
-          "week": "2026-48"
-        }
-      ]
-    },
-    "abiodun tiago": {
-      "country": "POR",
-      "display_name": "Abiodun Tiago",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T19:27:00.788414+00:00",
-      "model_eligible": false,
-      "query_name": "Tiago Abiodun",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "MS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-29",
-          "lost": 0,
-          "played": 4,
-          "won": 4
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_cf3rmhjg",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "MS",
-          "list": "youth",
-          "points": 3170,
-          "rank": 48,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "youth",
-          "points": 1905,
-          "rank": 33,
+          "points": 361,
+          "rank": 93,
           "week": "2026-48"
         },
         {
           "discipline": "XD",
-          "list": "youth",
-          "points": 1035,
-          "rank": 59,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "XD",
-          "list": "youth",
-          "points": 1725,
-          "rank": 96,
+          "list": "senior",
+          "points": 169,
+          "rank": 81,
           "week": "2026-48"
         }
       ]
-    },
-    "kulczycki samuel": {
-      "country": "POL",
-      "display_name": "Kulczycki Samuel",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-12-01T09:03:33.007671+00:00",
-      "model_eligible": false,
-      "query_name": "Samuel Kulczycki",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_8a7j929n",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
     },
     "mengel steffen": {
       "country": "GER",
@@ -847,50 +439,28 @@
       "status": "exact_name_match_identity_unverified",
       "world_ranks": []
     },
-    "gnanasekaran sathiyan": {
-      "country": "IND",
-      "display_name": "Gnanasekaran Sathiyan",
+    "dyjas jakub": {
+      "country": "POL",
+      "display_name": "Dyjas Jakub",
       "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-27T07:50:47.730402+00:00",
+      "looked_up_at_utc": "2026-12-01T09:03:57.831882+00:00",
       "model_eligible": false,
-      "query_name": "Sathiyan Gnanasekaran",
+      "query_name": "Jakub Dyjas",
       "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
       "records_by_discipline": [
         {
           "discipline": "MS",
-          "first_match": "2026-11-26",
-          "last_match": "2026-11-26",
+          "first_match": "2026-11-30",
+          "last_match": "2026-11-30",
           "lost": 0,
-          "played": 2,
-          "won": 2
+          "played": 1,
+          "won": 1
         }
       ],
       "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_zjsw0615",
+      "source_player_id": "pl_abhx5m4g",
       "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "MS",
-          "list": "senior",
-          "points": 443,
-          "rank": 80,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 440,
-          "rank": 40,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 462,
-          "rank": 78,
-          "week": "2026-48"
-        }
-      ]
+      "world_ranks": []
     },
     "gomez gustavo": {
       "country": "CHI",
@@ -952,36 +522,13 @@
         }
       ]
     },
-    "dyjas jakub": {
-      "country": "POL",
-      "display_name": "Dyjas Jakub",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-12-01T09:03:57.831882+00:00",
-      "model_eligible": false,
-      "query_name": "Jakub Dyjas",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "MS",
-          "first_match": "2026-11-30",
-          "last_match": "2026-11-30",
-          "lost": 0,
-          "played": 1,
-          "won": 1
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_abhx5m4g",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": []
-    },
-    "de leo nodrest": {
+    "alexis kouraichi": {
       "country": "FRA",
-      "display_name": "De Nodrest Leo",
+      "display_name": "Kouraichi Alexis",
       "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-12-01T09:04:10.212486+00:00",
+      "looked_up_at_utc": "2026-12-01T02:31:59.217717+00:00",
       "model_eligible": false,
-      "query_name": "Leo de Nodrest",
+      "query_name": "Alexis Kouraichi",
       "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
       "records_by_discipline": [
         {
@@ -996,27 +543,43 @@
           "discipline": "MD",
           "first_match": "2026-11-30",
           "last_match": "2026-11-30",
+          "lost": 1,
+          "played": 1,
+          "won": 0
+        }
+      ],
+      "source": "Table Tennis API (DeveloperData)",
+      "source_player_id": "pl_a0jemzkx",
+      "status": "exact_name_match_identity_unverified",
+      "world_ranks": []
+    },
+    "bardet lilian": {
+      "country": "FRA",
+      "display_name": "Bardet Lilian",
+      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
+      "looked_up_at_utc": "2026-12-01T09:03:20.837520+00:00",
+      "model_eligible": false,
+      "query_name": "Lilian Bardet",
+      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
+      "records_by_discipline": [
+        {
+          "discipline": "MD",
+          "first_match": "2026-11-30",
+          "last_match": "2026-11-30",
           "lost": 0,
           "played": 1,
           "won": 1
         }
       ],
       "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_8y1q5q1n",
+      "source_player_id": "pl_61mzmft4",
       "status": "exact_name_match_identity_unverified",
       "world_ranks": [
         {
           "discipline": "MS",
           "list": "senior",
-          "points": 580,
-          "rank": 64,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 564,
-          "rank": 30,
+          "points": 342,
+          "rank": 100,
           "week": "2026-48"
         },
         {
@@ -1029,147 +592,48 @@
         {
           "discipline": "MD",
           "list": "senior",
-          "points": 125,
-          "rank": 94,
+          "points": 290,
+          "rank": 53,
           "week": "2026-48"
         },
         {
           "discipline": "MD",
           "list": "senior",
-          "points": 1100,
-          "rank": 30,
+          "points": 180,
+          "rank": 73,
           "week": "2026-48"
         },
         {
-          "discipline": "XD",
+          "discipline": "MD",
           "list": "senior",
-          "points": 286,
-          "rank": 47,
+          "points": 900,
+          "rank": 40,
           "week": "2026-48"
         }
       ]
     },
     "kay stumper": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "hyuk kwon": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "luka mladenovic": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "choi jiwook": {
-      "country": "KOR",
-      "display_name": "Choi Jiwook",
-      "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-29T19:27:19.347860+00:00",
-      "model_eligible": false,
-      "query_name": "Jiwook Choi",
-      "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
-      "records_by_discipline": [
-        {
-          "discipline": "MS",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-29",
-          "lost": 0,
-          "played": 3,
-          "won": 3
-        },
-        {
-          "discipline": "MD",
-          "first_match": "2026-11-28",
-          "last_match": "2026-11-29",
-          "lost": 1,
-          "played": 2,
-          "won": 1
-        }
-      ],
-      "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_9gv74p47",
-      "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "XD",
-          "list": "senior",
-          "points": 250,
-          "rank": 59,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "XD",
-          "list": "senior",
-          "points": 359,
-          "rank": 90,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "youth",
-          "points": 1170,
-          "rank": 49,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "XD",
-          "list": "youth",
-          "points": 1830,
-          "rank": 89,
-          "week": "2026-48"
-        }
-      ]
-    },
-    "freitas marcos": {
-      "status": "queued_not_checked",
-      "source": "Table Tennis API (DeveloperData)",
-      "identity_note": "Queued for a budgeted free-tier player-directory lookup.",
-      "model_eligible": false
-    },
-    "cedric meissner": {
       "country": "GER",
-      "display_name": "Meissner Cedric",
+      "display_name": "Stumper Kay",
       "identity_note": "Unique full-token name candidate in Table Tennis API. The name match is not independent proof that this is the same athlete as the Polymarket listing.",
-      "looked_up_at_utc": "2026-11-25T19:25:43.152377+00:00",
+      "looked_up_at_utc": "2026-12-01T14:38:56.180448+00:00",
       "model_eligible": false,
-      "query_name": "Cedric Meissner",
+      "query_name": "Kay Stumper",
       "record_window_note": "Free plan visibility window only (yesterday through upcoming dates); not a career-total record.",
       "records_by_discipline": [
         {
           "discipline": "MS",
-          "first_match": "2026-11-25",
-          "last_match": "2026-11-25",
-          "lost": 1,
-          "played": 1,
-          "won": 0
+          "first_match": "2026-11-30",
+          "last_match": "2026-12-01",
+          "lost": 0,
+          "played": 2,
+          "won": 2
         }
       ],
       "source": "Table Tennis API (DeveloperData)",
-      "source_player_id": "pl_6bs442ej",
+      "source_player_id": "pl_n5sr1grn",
       "status": "exact_name_match_identity_unverified",
-      "world_ranks": [
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 125,
-          "rank": 97,
-          "week": "2026-48"
-        },
-        {
-          "discipline": "MD",
-          "list": "senior",
-          "points": 120,
-          "rank": 98,
-          "week": "2026-48"
-        }
-      ]
+      "world_ranks": []
     }
   }
 }
