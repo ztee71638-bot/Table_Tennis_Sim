@@ -58781,7 +58781,7 @@
             "discipline": null,
             "downAndDistance": null,
             "durations": null,
-            "endTime": "2026-11-27T04:34:49.000Z",
+            "endTime": null,
             "fightCard": null,
             "fightDiscipline": null,
             "fightResult": null,
@@ -110083,12 +110083,12 @@
           "date": "2026-11-26",
           "hasNextPage": true,
           "leagueCount": 10,
-          "nextCursor": "9luSRxj8-fUiLqg7E1P-kGTg",
+          "nextCursor": "Ta1bqPQYkmTN1AZ2xu_Kgb8G",
           "page": 0,
           "sport": "table-tennis"
         }
       },
-      "sha256": "fd0e84078ea3ab3ff5dcebe845c9ed48b8c27593fe7ff0278a11e6b905b953f7"
+      "sha256": "58fa8eb8b7facfcfde32907a4386b4530c7aa16e80ec801265e4d804a748f75b"
     },
     {
       "page": 1,
@@ -187480,5 +187480,5 @@
       "sha256": "cb069d256b4af7f78f4313cb332bef36fd7223d91aa84b97e8fffa36a4f4c409"
     }
   ],
-  "retrieved_at": "2026-12-01T20:30:45.816842+00:00"
+  "retrieved_at": "2026-12-02T02:44:16.679286+00:00"
 }
