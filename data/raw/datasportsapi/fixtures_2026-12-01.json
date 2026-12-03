@@ -12967,7 +12967,7 @@
             "discipline": null,
             "downAndDistance": null,
             "durations": null,
-            "endTime": null,
+            "endTime": "2026-12-01T02:33:10.237Z",
             "fightCard": null,
             "fightDiscipline": null,
             "fightResult": null,
@@ -14165,7 +14165,7 @@
             "discipline": null,
             "downAndDistance": null,
             "durations": null,
-            "endTime": null,
+            "endTime": "2026-12-01T03:48:05.263Z",
             "fightCard": null,
             "fightDiscipline": null,
             "fightResult": null,
@@ -17877,7 +17877,7 @@
             "discipline": null,
             "downAndDistance": null,
             "durations": null,
-            "endTime": null,
+            "endTime": "2026-12-01T08:54:20.661Z",
             "fightCard": null,
             "fightDiscipline": null,
             "fightResult": null,
@@ -88932,7 +88932,7 @@
             "discipline": null,
             "downAndDistance": null,
             "durations": null,
-            "endTime": null,
+            "endTime": "2026-12-01T12:50:09.979Z",
             "fightCard": null,
             "fightDiscipline": null,
             "fightResult": null,
@@ -103023,7 +103023,7 @@
             "discipline": null,
             "downAndDistance": null,
             "durations": null,
-            "endTime": null,
+            "endTime": "2026-12-01T20:23:12.618Z",
             "fightCard": null,
             "fightDiscipline": null,
             "fightResult": null,
@@ -110482,12 +110482,12 @@
           "date": "2026-12-01",
           "hasNextPage": true,
           "leagueCount": 10,
-          "nextCursor": "k0N9kw8MIqqQkRKFRU0-HImw",
+          "nextCursor": "-o6w0SqPGVOfBHojZJ5aaXns",
           "page": 0,
           "sport": "table-tennis"
         }
       },
-      "sha256": "40ff8e4328ecc32959c4734d62dcd43fa8ac68c6b8b0ffb6d54b6e0ee549e57b"
+      "sha256": "6c289d6fad6fb851822f581c4517f85be5705201a57b4d2ed86c1aa73d0eda77"
     },
     {
       "page": 1,
@@ -189968,5 +189968,5 @@
       "sha256": "4914459507b14646998d6795e3d206f7573210e0ee79083fb534ccb1d6fbbbf2"
     }
   ],
-  "retrieved_at": "2026-12-03T14:48:16.006678+00:00"
+  "retrieved_at": "2026-12-03T20:26:36.844561+00:00"
 }
