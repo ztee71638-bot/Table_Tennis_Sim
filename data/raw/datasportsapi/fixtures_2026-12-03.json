@@ -48396,7 +48396,7 @@
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 7,
+                "period1": 6,
                 "period2": 3,
                 "period3": 3
               },
@@ -48436,14 +48436,14 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 2,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
               "periods": {
-                "period1": 10,
+                "period1": 11,
                 "period2": 11,
                 "period3": 11
               },
@@ -184805,8 +184805,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "0f1ba3ad946c75f809c23596167d04354f1e36cce0f7b3f1d847bb45f4ba6117"
+      "sha256": "b6eca50fd95709b413be3659dd3a63b9825295cd83279a4a886b8ec3e34cfba5"
     }
   ],
-  "retrieved_at": "2026-12-04T07:54:04.079203+00:00"
+  "retrieved_at": "2026-12-04T13:45:55.127310+00:00"
 }
