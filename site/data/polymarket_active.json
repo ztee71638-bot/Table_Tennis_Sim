@@ -1,749 +1,23 @@
 {
   "source": "Polymarket US public read-only listings",
-  "retrieved_at_utc": "2026-12-04T13:53:53.381450+00:00",
+  "retrieved_at_utc": "2026-12-04T19:43:04.860125+00:00",
   "events_count": 100,
-  "players_count": 69,
+  "players_count": 65,
   "history_source": {
     "available": true,
-    "matches_loaded": 23149,
+    "matches_loaded": 23490,
     "source_key": "datasportsapi_table_tennis"
   },
   "tabletennisapi_source": {
     "available": true,
     "source": "Table Tennis API (DeveloperData)",
-    "retrieved_at_utc": "2026-12-04T13:53:27.842633+00:00",
+    "retrieved_at_utc": "2026-12-04T19:42:39.933390+00:00",
     "names_checked": 121,
     "players_checked_today": 0,
     "calls_today": 0,
     "daily_safety_budget": 40
   },
   "events": [
-    {
-      "event_id": "347522",
-      "slug": "setkamecz-stimic-veiluk-2026-12-04",
-      "title": "Stibor Michal vs. Veigl Lukas",
-      "competition": "Setka Cup",
-      "start_time_utc": "2026-12-04T13:50:00Z",
-      "end_time_utc": "",
-      "active": true,
-      "closed": false,
-      "url": "https://polymarket.us/event/setkamecz-stimic-veiluk-2026-12-04",
-      "player_a": {
-        "name": "Stibor Michal",
-        "history": {
-          "status": "name_initial_match_review_only",
-          "display_name": "Stibor M.",
-          "source_player_id": "633190",
-          "matches_count": 19,
-          "wins": 12,
-          "losses": 7,
-          "last_match_date": "2026-12-04",
-          "competition_matches": 19,
-          "recent_matches": [
-            {
-              "date": "2026-12-04",
-              "time": "12:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Makara M.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-12-04",
-              "time": "11:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Kaderabek O.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-12-04",
-              "time": "10:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Veigl L.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-25",
-              "time": "09:28:00",
-              "competition": "Setka Cup",
-              "opponent": "Burylov V.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-25",
-              "time": "09:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Kaderabek O.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-25",
-              "time": "08:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Heinzl L.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-25",
-              "time": "06:30:00",
-              "competition": "Setka Cup",
-              "opponent": "Burylov V.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-23",
-              "time": "13:50:00",
-              "competition": "Setka Cup",
-              "opponent": "Lukas A.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-23",
-              "time": "12:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Makara M.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-23",
-              "time": "11:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Lukas A.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-23",
-              "time": "10:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Kocvara M.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-20",
-              "time": "09:20:00",
-              "competition": "Setka Cup",
-              "opponent": "Jan Rochowanski",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-20",
-              "time": "08:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Dobias L.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-20",
-              "time": "07:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Kaderabek O.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-20",
-              "time": "06:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Jan Rochowanski",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-18",
-              "time": "09:13:00",
-              "competition": "Setka Cup",
-              "opponent": "Pisa R.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-18",
-              "time": "08:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Pisa R.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-18",
-              "time": "07:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Kocvara M.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-18",
-              "time": "06:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Dobias L.",
-              "result": "W",
-              "score": "3-2"
-            }
-          ],
-          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-        },
-        "model_record": {
-          "status": "not_applicable",
-          "identity_note": "WTT model lookup is only used for WTT listings."
-        }
-      },
-      "player_b": {
-        "name": "Veigl Lukas",
-        "history": {
-          "status": "name_initial_match_review_only",
-          "display_name": "Veigl L.",
-          "source_player_id": "626948",
-          "matches_count": 46,
-          "wins": 19,
-          "losses": 27,
-          "last_match_date": "2026-12-04",
-          "competition_matches": 46,
-          "recent_matches": [
-            {
-              "date": "2026-12-04",
-              "time": "12:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Kaderabek O.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-12-04",
-              "time": "11:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Makara M.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-12-04",
-              "time": "10:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Stibor M.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-12-01",
-              "time": "20:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Krames Snr J.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-12-01",
-              "time": "19:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Gasparovic D.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-12-01",
-              "time": "18:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Chalupa J.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-30",
-              "time": "17:28:00",
-              "competition": "Setka Cup",
-              "opponent": "Burylov V.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-30",
-              "time": "17:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Heinzl L.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-30",
-              "time": "16:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Burylov V.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-30",
-              "time": "14:30:00",
-              "competition": "Setka Cup",
-              "opponent": "Marek V.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "21:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Chalupa J.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "20:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Grubr V.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "19:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Pisa R.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "18:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Chalupa J.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "09:18:00",
-              "competition": "Setka Cup",
-              "opponent": "Gasparovic D.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "08:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Kocvara M.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "07:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Bouska M.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "06:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Gasparovic D.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-26",
-              "time": "21:13:00",
-              "competition": "Setka Cup",
-              "opponent": "Josef Dolezal",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-26",
-              "time": "20:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Senk J.",
-              "result": "L",
-              "score": "1-3"
-            }
-          ],
-          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-        },
-        "model_record": {
-          "status": "not_applicable",
-          "identity_note": "WTT model lookup is only used for WTT listings."
-        }
-      }
-    },
-    {
-      "event_id": "347523",
-      "slug": "setkamecz-svimat-sempet-2026-12-04",
-      "title": "Svitac Matej vs. Semrad Petr",
-      "competition": "Setka Cup",
-      "start_time_utc": "2026-12-04T14:05:00Z",
-      "end_time_utc": "",
-      "active": true,
-      "closed": false,
-      "url": "https://polymarket.us/event/setkamecz-svimat-sempet-2026-12-04",
-      "player_a": {
-        "name": "Svitac Matej",
-        "history": {
-          "status": "name_initial_match_review_only",
-          "display_name": "Svitac M.",
-          "source_player_id": "625163",
-          "matches_count": 19,
-          "wins": 13,
-          "losses": 6,
-          "last_match_date": "2026-12-04",
-          "competition_matches": 19,
-          "recent_matches": [
-            {
-              "date": "2026-12-04",
-              "time": "13:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Semrad P.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-12-04",
-              "time": "12:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Hajek Miroslav",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-12-04",
-              "time": "10:30:00",
-              "competition": "Setka Cup",
-              "opponent": "Vasatko Z.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "13:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Brichacek D.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "12:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Mezera O.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "11:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Brichacek D.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "10:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Hala P.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "14:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Smazik L.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "12:30:00",
-              "competition": "Setka Cup",
-              "opponent": "Kolman L.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "11:30:00",
-              "competition": "Setka Cup",
-              "opponent": "Smazik L.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "10:30:00",
-              "competition": "Setka Cup",
-              "opponent": "Semrad P.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-20",
-              "time": "14:10:00",
-              "competition": "Setka Cup",
-              "opponent": "Smazik L.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-20",
-              "time": "13:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Smazik L.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-20",
-              "time": "12:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Simek J.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-20",
-              "time": "10:30:00",
-              "competition": "Setka Cup",
-              "opponent": "Herrmann V.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-18",
-              "time": "13:28:00",
-              "competition": "Setka Cup",
-              "opponent": "Vlastimil Honemann",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-18",
-              "time": "12:30:00",
-              "competition": "Setka Cup",
-              "opponent": "Vlastimil Honemann",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-18",
-              "time": "12:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Herrmann V.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-18",
-              "time": "11:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Merkl R.",
-              "result": "W",
-              "score": "3-1"
-            }
-          ],
-          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-        },
-        "model_record": {
-          "status": "not_applicable",
-          "identity_note": "WTT model lookup is only used for WTT listings."
-        }
-      },
-      "player_b": {
-        "name": "Semrad Petr",
-        "history": {
-          "status": "name_initial_match_review_only",
-          "display_name": "Semrad P.",
-          "source_player_id": "4344",
-          "matches_count": 36,
-          "wins": 21,
-          "losses": 15,
-          "last_match_date": "2026-12-04",
-          "competition_matches": 36,
-          "recent_matches": [
-            {
-              "date": "2026-12-04",
-              "time": "13:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Svitac M.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-12-04",
-              "time": "11:30:00",
-              "competition": "Setka Cup",
-              "opponent": "Vasatko Z.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-12-04",
-              "time": "11:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Hajek Miroslav",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-12-02",
-              "time": "17:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Hajek Miroslav",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-12-02",
-              "time": "16:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Horak D.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-12-02",
-              "time": "15:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Hajek Miroslav",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-12-02",
-              "time": "14:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Mezera O.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "09:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Kolman L.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "08:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Kolman L.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "07:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Orlowski P.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "06:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Simecek Jnr J.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "13:43:00",
-              "competition": "Setka Cup",
-              "opponent": "Kolman L.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "13:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Smazik L.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "12:00:00",
-              "competition": "Setka Cup",
-              "opponent": "Kolman L.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-28",
-              "time": "10:30:00",
-              "competition": "Setka Cup",
-              "opponent": "Svitac M.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "17:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Hajek Miroslav",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "16:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Hajek Miroslav",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "15:45:00",
-              "competition": "Setka Cup",
-              "opponent": "Vana M.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "15:43:00",
-              "competition": "Setka Cup",
-              "opponent": "Vana M.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "14:15:00",
-              "competition": "Setka Cup",
-              "opponent": "Mezera O.",
-              "result": "W",
-              "score": "3-1"
-            }
-          ],
-          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-        },
-        "model_record": {
-          "status": "not_applicable",
-          "identity_note": "WTT model lookup is only used for WTT listings."
-        }
-      }
-    },
     {
       "event_id": "345358",
       "slug": "setkamemd-gridmi-copmih-2026-12-04",
@@ -969,6 +243,249 @@
               "opponent": "Plescaci V.",
               "result": "W",
               "score": "3-1"
+            }
+          ],
+          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
+        },
+        "model_record": {
+          "status": "not_applicable",
+          "identity_note": "WTT model lookup is only used for WTT listings."
+        }
+      }
+    },
+    {
+      "event_id": "345351",
+      "slug": "setkameua-hairus-necvad-2026-12-04",
+      "title": "Haiseniuk Ruslan vs. Nechyporuk Vadym",
+      "competition": "Setka Cup",
+      "start_time_utc": "2026-12-04T23:00:00Z",
+      "end_time_utc": "",
+      "active": true,
+      "closed": false,
+      "url": "https://polymarket.us/event/setkameua-hairus-necvad-2026-12-04",
+      "player_a": {
+        "name": "Haiseniuk Ruslan",
+        "history": {
+          "status": "exact_name_match_identity_unverified",
+          "display_name": "Ruslan Haiseniuk",
+          "source_player_id": "202189",
+          "matches_count": 29,
+          "wins": 12,
+          "losses": 17,
+          "last_match_date": "2026-11-29",
+          "competition_matches": 29,
+          "recent_matches": [
+            {
+              "date": "2026-11-29",
+              "time": "12:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Napirko O.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "11:05:00",
+              "competition": "Setka Cup",
+              "opponent": "Romaniak I.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "09:05:00",
+              "competition": "Setka Cup",
+              "opponent": "Shmyndra Y.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "07:05:00",
+              "competition": "Setka Cup",
+              "opponent": "Plishylo V.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "06:05:00",
+              "competition": "Setka Cup",
+              "opponent": "Kravets Y.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "20:05:00",
+              "competition": "Setka Cup",
+              "opponent": "Plishylo V.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "18:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Nechyporuk V.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "16:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Romaniak I.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "14:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Kravets Y.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "13:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Bindas O.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "03:00:00",
+              "competition": "Setka Cup",
+              "opponent": "Denys Shcherbak",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "02:00:00",
+              "competition": "Setka Cup",
+              "opponent": "Romaniak I.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "01:00:00",
+              "competition": "Setka Cup",
+              "opponent": "Kovalchuk N.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-27",
+              "time": "23:30:00",
+              "competition": "Setka Cup",
+              "opponent": "Plishylo V.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-27",
+              "time": "21:30:00",
+              "competition": "Setka Cup",
+              "opponent": "Napirko O.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "16:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Kozachuk I.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "15:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Romaniak I.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "14:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Denys Shcherbak",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "13:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Rak S.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "02:00:00",
+              "competition": "Setka Cup",
+              "opponent": "Kozachuk I.",
+              "result": "L",
+              "score": "0-3"
+            }
+          ],
+          "identity_note": "Exact name match in DataSportsAPI, but cross-source identity is not independently verified. Treat this history as a candidate, not a confirmed identity."
+        },
+        "model_record": {
+          "status": "not_applicable",
+          "identity_note": "WTT model lookup is only used for WTT listings."
+        }
+      },
+      "player_b": {
+        "name": "Nechyporuk Vadym",
+        "history": {
+          "status": "name_initial_match_review_only",
+          "display_name": "Nechyporuk V.",
+          "source_player_id": "1499021",
+          "matches_count": 4,
+          "wins": 1,
+          "losses": 3,
+          "last_match_date": "2026-11-28",
+          "competition_matches": 4,
+          "recent_matches": [
+            {
+              "date": "2026-11-28",
+              "time": "19:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Romaniak I.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "18:35:00",
+              "competition": "Setka Cup",
+              "opponent": "Ruslan Haiseniuk",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "17:05:00",
+              "competition": "Setka Cup",
+              "opponent": "Bindas O.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "15:05:00",
+              "competition": "Setka Cup",
+              "opponent": "Plishylo V.",
+              "result": "L",
+              "score": "1-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -1340,6 +857,210 @@
               "opponent": "Melintii V.",
               "result": "W",
               "score": "3-0"
+            }
+          ],
+          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
+        },
+        "model_record": {
+          "status": "not_applicable",
+          "identity_note": "WTT model lookup is only used for WTT listings."
+        }
+      }
+    },
+    {
+      "event_id": "345352",
+      "slug": "setkameua-fasiva-kanden-2026-12-04",
+      "title": "Fashchevskyi Ivan vs. Kantarevych Denys",
+      "competition": "Setka Cup",
+      "start_time_utc": "2026-12-04T23:15:00Z",
+      "end_time_utc": "",
+      "active": true,
+      "closed": false,
+      "url": "https://polymarket.us/event/setkameua-fasiva-kanden-2026-12-04",
+      "player_a": {
+        "name": "Fashchevskyi Ivan",
+        "history": {
+          "status": "not_found",
+          "candidate_count": 0,
+          "identity_note": "No unique source-scoped player candidate; history is not attached.",
+          "matches": []
+        },
+        "model_record": {
+          "status": "not_applicable",
+          "identity_note": "WTT model lookup is only used for WTT listings."
+        }
+      },
+      "player_b": {
+        "name": "Kantarevych Denys",
+        "history": {
+          "status": "name_initial_match_review_only",
+          "display_name": "Kantarevych D.",
+          "source_player_id": "1176257",
+          "matches_count": 30,
+          "wins": 21,
+          "losses": 9,
+          "last_match_date": "2026-11-29",
+          "competition_matches": 30,
+          "recent_matches": [
+            {
+              "date": "2026-11-29",
+              "time": "19:55:00",
+              "competition": "Setka Cup",
+              "opponent": "Kozoriz D.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "17:55:00",
+              "competition": "Setka Cup",
+              "opponent": "Volodymyr Dobrovolskyi",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "15:55:00",
+              "competition": "Setka Cup",
+              "opponent": "Kotiash A.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "14:55:00",
+              "competition": "Setka Cup",
+              "opponent": "Slozka M.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "13:55:00",
+              "competition": "Setka Cup",
+              "opponent": "Kolos Y.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "02:30:00",
+              "competition": "Setka Cup",
+              "opponent": "Slozka M.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "01:28:00",
+              "competition": "Setka Cup",
+              "opponent": "Kotiash A.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "00:00:00",
+              "competition": "Setka Cup",
+              "opponent": "Volodymyr Dobrovolskyi",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "22:30:00",
+              "competition": "Setka Cup",
+              "opponent": "Slozka M.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "21:00:00",
+              "competition": "Setka Cup",
+              "opponent": "Kozoriz D.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "04:15:00",
+              "competition": "Setka Cup",
+              "opponent": "Kotiash A.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "02:15:00",
+              "competition": "Setka Cup",
+              "opponent": "Volodymyr Korobko",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-28",
+              "time": "00:15:00",
+              "competition": "Setka Cup",
+              "opponent": "Volodymyr Dobrovolskyi",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-27",
+              "time": "23:15:00",
+              "competition": "Setka Cup",
+              "opponent": "Fashchevskiy I.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-27",
+              "time": "22:15:00",
+              "competition": "Setka Cup",
+              "opponent": "Vladyslav Kovalchuk",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-22",
+              "time": "18:55:00",
+              "competition": "Setka Cup",
+              "opponent": "Palii D.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-22",
+              "time": "17:55:00",
+              "competition": "Setka Cup",
+              "opponent": "Kozoriz D.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-22",
+              "time": "16:55:00",
+              "competition": "Setka Cup",
+              "opponent": "Prus S.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-22",
+              "time": "15:25:00",
+              "competition": "Setka Cup",
+              "opponent": "Oleksandr S.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-22",
+              "time": "13:25:00",
+              "competition": "Setka Cup",
+              "opponent": "Slozka M.",
+              "result": "L",
+              "score": "2-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -3920,12 +3641,20 @@
           "status": "name_initial_match_review_only",
           "display_name": "Schopf K.",
           "source_player_id": "880251",
-          "matches_count": 25,
-          "wins": 12,
+          "matches_count": 26,
+          "wins": 13,
           "losses": 13,
           "last_match_date": "2026-12-04",
-          "competition_matches": 25,
+          "competition_matches": 26,
           "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "14:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vladimir Cermak",
+              "result": "W",
+              "score": "3-2"
+            },
             {
               "date": "2026-12-04",
               "time": "13:00:00",
@@ -4077,14 +3806,6 @@
               "opponent": "Kapras K.",
               "result": "L",
               "score": "2-3"
-            },
-            {
-              "date": "2026-11-19",
-              "time": "21:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Zahradnik T.",
-              "result": "L",
-              "score": "0-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -5283,12 +5004,20 @@
           "status": "name_initial_match_review_only",
           "display_name": "Tuma D.",
           "source_player_id": "69500",
-          "matches_count": 70,
+          "matches_count": 71,
           "wins": 47,
-          "losses": 23,
+          "losses": 24,
           "last_match_date": "2026-12-04",
-          "competition_matches": 70,
+          "competition_matches": 71,
           "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "14:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Pozarsky J.",
+              "result": "L",
+              "score": "2-3"
+            },
             {
               "date": "2026-12-04",
               "time": "13:00:00",
@@ -5440,14 +5169,6 @@
               "opponent": "Bayer A.",
               "result": "L",
               "score": "0-3"
-            },
-            {
-              "date": "2026-12-01",
-              "time": "10:10:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Varnuska T.",
-              "result": "L",
-              "score": "1-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -9647,12 +9368,20 @@
           "status": "name_initial_match_review_only",
           "display_name": "Schopf K.",
           "source_player_id": "880251",
-          "matches_count": 25,
-          "wins": 12,
+          "matches_count": 26,
+          "wins": 13,
           "losses": 13,
           "last_match_date": "2026-12-04",
-          "competition_matches": 25,
+          "competition_matches": 26,
           "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "14:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vladimir Cermak",
+              "result": "W",
+              "score": "3-2"
+            },
             {
               "date": "2026-12-04",
               "time": "13:00:00",
@@ -9804,14 +9533,6 @@
               "opponent": "Kapras K.",
               "result": "L",
               "score": "2-3"
-            },
-            {
-              "date": "2026-11-19",
-              "time": "21:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Zahradnik T.",
-              "result": "L",
-              "score": "0-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -10402,12 +10123,20 @@
           "status": "name_initial_match_review_only",
           "display_name": "Tuma D.",
           "source_player_id": "69500",
-          "matches_count": 70,
+          "matches_count": 71,
           "wins": 47,
-          "losses": 23,
+          "losses": 24,
           "last_match_date": "2026-12-04",
-          "competition_matches": 70,
+          "competition_matches": 71,
           "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "14:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Pozarsky J.",
+              "result": "L",
+              "score": "2-3"
+            },
             {
               "date": "2026-12-04",
               "time": "13:00:00",
@@ -10559,14 +10288,6 @@
               "opponent": "Bayer A.",
               "result": "L",
               "score": "0-3"
-            },
-            {
-              "date": "2026-12-01",
-              "time": "10:10:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Varnuska T.",
-              "result": "L",
-              "score": "1-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -13324,12 +13045,20 @@
           "status": "name_initial_match_review_only",
           "display_name": "Tuma D.",
           "source_player_id": "69500",
-          "matches_count": 70,
+          "matches_count": 71,
           "wins": 47,
-          "losses": 23,
+          "losses": 24,
           "last_match_date": "2026-12-04",
-          "competition_matches": 70,
+          "competition_matches": 71,
           "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "14:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Pozarsky J.",
+              "result": "L",
+              "score": "2-3"
+            },
             {
               "date": "2026-12-04",
               "time": "13:00:00",
@@ -13481,14 +13210,6 @@
               "opponent": "Bayer A.",
               "result": "L",
               "score": "0-3"
-            },
-            {
-              "date": "2026-12-01",
-              "time": "10:10:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Varnuska T.",
-              "result": "L",
-              "score": "1-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -15833,12 +15554,20 @@
           "status": "name_initial_match_review_only",
           "display_name": "Schopf K.",
           "source_player_id": "880251",
-          "matches_count": 25,
-          "wins": 12,
+          "matches_count": 26,
+          "wins": 13,
           "losses": 13,
           "last_match_date": "2026-12-04",
-          "competition_matches": 25,
+          "competition_matches": 26,
           "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "14:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vladimir Cermak",
+              "result": "W",
+              "score": "3-2"
+            },
             {
               "date": "2026-12-04",
               "time": "13:00:00",
@@ -15990,14 +15719,6 @@
               "opponent": "Kapras K.",
               "result": "L",
               "score": "2-3"
-            },
-            {
-              "date": "2026-11-19",
-              "time": "21:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Zahradnik T.",
-              "result": "L",
-              "score": "0-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -22067,12 +21788,52 @@
           "status": "name_initial_match_review_only",
           "display_name": "Syroha M.",
           "source_player_id": "58490",
-          "matches_count": 27,
-          "wins": 14,
-          "losses": 13,
+          "matches_count": 32,
+          "wins": 15,
+          "losses": 17,
           "last_match_date": "2026-12-04",
-          "competition_matches": 27,
+          "competition_matches": 32,
           "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "17:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Hruska Snr V.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "16:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Barta M.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "15:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mikyska L.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "14:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Strnad J.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "13:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Strnad J.",
+              "result": "L",
+              "score": "0-3"
+            },
             {
               "date": "2026-12-04",
               "time": "12:00:00",
@@ -22192,46 +21953,6 @@
               "opponent": "Drabek Z.",
               "result": "L",
               "score": "0-3"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "17:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Vilhan M.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "16:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Drabek Z.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "15:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Briska J.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-17",
-              "time": "12:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Vilhan M.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "14:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Hruska Snr V.",
-              "result": "L",
-              "score": "2-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -26406,12 +26127,52 @@
           "status": "name_initial_match_review_only",
           "display_name": "Syroha M.",
           "source_player_id": "58490",
-          "matches_count": 27,
-          "wins": 14,
-          "losses": 13,
+          "matches_count": 32,
+          "wins": 15,
+          "losses": 17,
           "last_match_date": "2026-12-04",
-          "competition_matches": 27,
+          "competition_matches": 32,
           "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "17:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Hruska Snr V.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "16:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Barta M.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "15:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mikyska L.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "14:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Strnad J.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "13:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Strnad J.",
+              "result": "L",
+              "score": "0-3"
+            },
             {
               "date": "2026-12-04",
               "time": "12:00:00",
@@ -26531,46 +26292,6 @@
               "opponent": "Drabek Z.",
               "result": "L",
               "score": "0-3"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "17:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Vilhan M.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "16:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Drabek Z.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "15:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Briska J.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-17",
-              "time": "12:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Vilhan M.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "14:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Hruska Snr V.",
-              "result": "L",
-              "score": "2-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -27042,12 +26763,52 @@
           "status": "name_initial_match_review_only",
           "display_name": "Syroha M.",
           "source_player_id": "58490",
-          "matches_count": 27,
-          "wins": 14,
-          "losses": 13,
+          "matches_count": 32,
+          "wins": 15,
+          "losses": 17,
           "last_match_date": "2026-12-04",
-          "competition_matches": 27,
+          "competition_matches": 32,
           "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "17:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Hruska Snr V.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "16:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Barta M.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "15:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mikyska L.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "14:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Strnad J.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "13:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Strnad J.",
+              "result": "L",
+              "score": "0-3"
+            },
             {
               "date": "2026-12-04",
               "time": "12:00:00",
@@ -27167,46 +26928,6 @@
               "opponent": "Drabek Z.",
               "result": "L",
               "score": "0-3"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "17:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Vilhan M.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "16:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Drabek Z.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-27",
-              "time": "15:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Briska J.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-17",
-              "time": "12:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Vilhan M.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "14:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Hruska Snr V.",
-              "result": "L",
-              "score": "2-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -29175,12 +28896,20 @@
         "status": "name_initial_match_review_only",
         "display_name": "Tuma D.",
         "source_player_id": "69500",
-        "matches_count": 70,
+        "matches_count": 71,
         "wins": 47,
-        "losses": 23,
+        "losses": 24,
         "last_match_date": "2026-12-04",
-        "competition_matches": 70,
+        "competition_matches": 71,
         "recent_matches": [
+          {
+            "date": "2026-12-04",
+            "time": "14:30:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Pozarsky J.",
+            "result": "L",
+            "score": "2-3"
+          },
           {
             "date": "2026-12-04",
             "time": "13:00:00",
@@ -29332,14 +29061,6 @@
             "opponent": "Bayer A.",
             "result": "L",
             "score": "0-3"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "10:10:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Varnuska T.",
-            "result": "L",
-            "score": "1-3"
           }
         ],
         "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -29584,6 +29305,11 @@
     {
       "name": "Fashchevskyi Ivan",
       "events": [
+        {
+          "title": "Fashchevskyi Ivan vs. Kantarevych Denys",
+          "competition": "Setka Cup",
+          "url": "https://polymarket.us/event/setkameua-fasiva-kanden-2026-12-04"
+        },
         {
           "title": "Potapov Mykhailo vs. Fashchevskyi Ivan",
           "competition": "Setka Cup",
@@ -30219,6 +29945,11 @@
     {
       "name": "Haiseniuk Ruslan",
       "events": [
+        {
+          "title": "Haiseniuk Ruslan vs. Nechyporuk Vadym",
+          "competition": "Setka Cup",
+          "url": "https://polymarket.us/event/setkameua-hairus-necvad-2026-12-04"
+        },
         {
           "title": "Hura Orest vs. Haiseniuk Ruslan",
           "competition": "Setka Cup",
@@ -31236,6 +30967,11 @@
       "name": "Kantarevych Denys",
       "events": [
         {
+          "title": "Fashchevskyi Ivan vs. Kantarevych Denys",
+          "competition": "Setka Cup",
+          "url": "https://polymarket.us/event/setkameua-fasiva-kanden-2026-12-04"
+        },
+        {
           "title": "Budnikov Oleksandr vs. Kantarevych Denys",
           "competition": "Setka Cup",
           "url": "https://polymarket.us/event/setkameua-budole-kanden-2026-12-05"
@@ -31482,12 +31218,20 @@
         "status": "name_initial_match_review_only",
         "display_name": "Schopf K.",
         "source_player_id": "880251",
-        "matches_count": 25,
-        "wins": 12,
+        "matches_count": 26,
+        "wins": 13,
         "losses": 13,
         "last_match_date": "2026-12-04",
-        "competition_matches": 25,
+        "competition_matches": 26,
         "recent_matches": [
+          {
+            "date": "2026-12-04",
+            "time": "14:00:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Vladimir Cermak",
+            "result": "W",
+            "score": "3-2"
+          },
           {
             "date": "2026-12-04",
             "time": "13:00:00",
@@ -31639,14 +31383,6 @@
             "opponent": "Kapras K.",
             "result": "L",
             "score": "2-3"
-          },
-          {
-            "date": "2026-11-19",
-            "time": "21:00:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Zahradnik T.",
-            "result": "L",
-            "score": "0-3"
           }
         ],
         "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -34277,12 +34013,52 @@
         "status": "name_initial_match_review_only",
         "display_name": "Syroha M.",
         "source_player_id": "58490",
-        "matches_count": 27,
-        "wins": 14,
-        "losses": 13,
+        "matches_count": 32,
+        "wins": 15,
+        "losses": 17,
         "last_match_date": "2026-12-04",
-        "competition_matches": 27,
+        "competition_matches": 32,
         "recent_matches": [
+          {
+            "date": "2026-12-04",
+            "time": "17:30:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Hruska Snr V.",
+            "result": "W",
+            "score": "3-0"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "16:30:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Barta M.",
+            "result": "L",
+            "score": "0-3"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "15:30:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Mikyska L.",
+            "result": "L",
+            "score": "1-3"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "14:30:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Strnad J.",
+            "result": "L",
+            "score": "2-3"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "13:30:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Strnad J.",
+            "result": "L",
+            "score": "0-3"
+          },
           {
             "date": "2026-12-04",
             "time": "12:00:00",
@@ -34402,46 +34178,6 @@
             "opponent": "Drabek Z.",
             "result": "L",
             "score": "0-3"
-          },
-          {
-            "date": "2026-11-27",
-            "time": "17:30:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Vilhan M.",
-            "result": "W",
-            "score": "3-0"
-          },
-          {
-            "date": "2026-11-27",
-            "time": "16:00:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Drabek Z.",
-            "result": "L",
-            "score": "0-3"
-          },
-          {
-            "date": "2026-11-27",
-            "time": "15:00:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Briska J.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-17",
-            "time": "12:00:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Vilhan M.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-15",
-            "time": "14:00:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Hruska Snr V.",
-            "result": "L",
-            "score": "2-3"
           }
         ],
         "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -35050,6 +34786,11 @@
     {
       "name": "Nechyporuk Vadym",
       "events": [
+        {
+          "title": "Haiseniuk Ruslan vs. Nechyporuk Vadym",
+          "competition": "Setka Cup",
+          "url": "https://polymarket.us/event/setkameua-hairus-necvad-2026-12-04"
+        },
         {
           "title": "Napirko Oleh vs. Nechyporuk Vadym",
           "competition": "Setka Cup",
@@ -36809,193 +36550,6 @@
       }
     },
     {
-      "name": "Semrad Petr",
-      "events": [
-        {
-          "title": "Svitac Matej vs. Semrad Petr",
-          "competition": "Setka Cup",
-          "url": "https://polymarket.us/event/setkamecz-svimat-sempet-2026-12-04"
-        }
-      ],
-      "history": {
-        "status": "name_initial_match_review_only",
-        "display_name": "Semrad P.",
-        "source_player_id": "4344",
-        "matches_count": 36,
-        "wins": 21,
-        "losses": 15,
-        "last_match_date": "2026-12-04",
-        "competition_matches": 36,
-        "recent_matches": [
-          {
-            "date": "2026-12-04",
-            "time": "13:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Svitac M.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "11:30:00",
-            "competition": "Setka Cup",
-            "opponent": "Vasatko Z.",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "11:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Hajek Miroslav",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-12-02",
-            "time": "17:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Hajek Miroslav",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-12-02",
-            "time": "16:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Horak D.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-12-02",
-            "time": "15:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Hajek Miroslav",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-12-02",
-            "time": "14:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Mezera O.",
-            "result": "W",
-            "score": "3-0"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "09:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Kolman L.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "08:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Kolman L.",
-            "result": "W",
-            "score": "3-0"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "07:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Orlowski P.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "06:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Simecek Jnr J.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "13:43:00",
-            "competition": "Setka Cup",
-            "opponent": "Kolman L.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "13:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Smazik L.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "12:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Kolman L.",
-            "result": "W",
-            "score": "3-0"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "10:30:00",
-            "competition": "Setka Cup",
-            "opponent": "Svitac M.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-27",
-            "time": "17:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Hajek Miroslav",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-27",
-            "time": "16:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Hajek Miroslav",
-            "result": "L",
-            "score": "0-3"
-          },
-          {
-            "date": "2026-11-27",
-            "time": "15:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Vana M.",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-11-27",
-            "time": "15:43:00",
-            "competition": "Setka Cup",
-            "opponent": "Vana M.",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-11-27",
-            "time": "14:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Mezera O.",
-            "result": "W",
-            "score": "3-1"
-          }
-        ],
-        "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-      },
-      "model_record": {
-        "status": "not_applicable",
-        "identity_note": "WTT model lookup is only used for WTT listings."
-      }
-    },
-    {
       "name": "Shmyndra Yurii",
       "events": [
         {
@@ -37061,364 +36615,6 @@
             "time": "06:35:00",
             "competition": "Setka Cup",
             "opponent": "Napirko O.",
-            "result": "W",
-            "score": "3-1"
-          }
-        ],
-        "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-      },
-      "model_record": {
-        "status": "not_applicable",
-        "identity_note": "WTT model lookup is only used for WTT listings."
-      }
-    },
-    {
-      "name": "Stibor Michal",
-      "events": [
-        {
-          "title": "Stibor Michal vs. Veigl Lukas",
-          "competition": "Setka Cup",
-          "url": "https://polymarket.us/event/setkamecz-stimic-veiluk-2026-12-04"
-        }
-      ],
-      "history": {
-        "status": "name_initial_match_review_only",
-        "display_name": "Stibor M.",
-        "source_player_id": "633190",
-        "matches_count": 19,
-        "wins": 12,
-        "losses": 7,
-        "last_match_date": "2026-12-04",
-        "competition_matches": 19,
-        "recent_matches": [
-          {
-            "date": "2026-12-04",
-            "time": "12:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Makara M.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "11:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Kaderabek O.",
-            "result": "L",
-            "score": "0-3"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "10:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Veigl L.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-25",
-            "time": "09:28:00",
-            "competition": "Setka Cup",
-            "opponent": "Burylov V.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-25",
-            "time": "09:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Kaderabek O.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-25",
-            "time": "08:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Heinzl L.",
-            "result": "L",
-            "score": "0-3"
-          },
-          {
-            "date": "2026-11-25",
-            "time": "06:30:00",
-            "competition": "Setka Cup",
-            "opponent": "Burylov V.",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "13:50:00",
-            "competition": "Setka Cup",
-            "opponent": "Lukas A.",
-            "result": "W",
-            "score": "3-0"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "12:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Makara M.",
-            "result": "W",
-            "score": "3-0"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "11:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Lukas A.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "10:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Kocvara M.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-20",
-            "time": "09:20:00",
-            "competition": "Setka Cup",
-            "opponent": "Jan Rochowanski",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-20",
-            "time": "08:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Dobias L.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-20",
-            "time": "07:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Kaderabek O.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-20",
-            "time": "06:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Jan Rochowanski",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-11-18",
-            "time": "09:13:00",
-            "competition": "Setka Cup",
-            "opponent": "Pisa R.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-18",
-            "time": "08:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Pisa R.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-18",
-            "time": "07:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Kocvara M.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-18",
-            "time": "06:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Dobias L.",
-            "result": "W",
-            "score": "3-2"
-          }
-        ],
-        "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-      },
-      "model_record": {
-        "status": "not_applicable",
-        "identity_note": "WTT model lookup is only used for WTT listings."
-      }
-    },
-    {
-      "name": "Svitac Matej",
-      "events": [
-        {
-          "title": "Svitac Matej vs. Semrad Petr",
-          "competition": "Setka Cup",
-          "url": "https://polymarket.us/event/setkamecz-svimat-sempet-2026-12-04"
-        }
-      ],
-      "history": {
-        "status": "name_initial_match_review_only",
-        "display_name": "Svitac M.",
-        "source_player_id": "625163",
-        "matches_count": 19,
-        "wins": 13,
-        "losses": 6,
-        "last_match_date": "2026-12-04",
-        "competition_matches": 19,
-        "recent_matches": [
-          {
-            "date": "2026-12-04",
-            "time": "13:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Semrad P.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "12:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Hajek Miroslav",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "10:30:00",
-            "competition": "Setka Cup",
-            "opponent": "Vasatko Z.",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "13:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Brichacek D.",
-            "result": "L",
-            "score": "0-3"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "12:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Mezera O.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "11:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Brichacek D.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "10:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Hala P.",
-            "result": "W",
-            "score": "3-0"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "14:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Smazik L.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "12:30:00",
-            "competition": "Setka Cup",
-            "opponent": "Kolman L.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "11:30:00",
-            "competition": "Setka Cup",
-            "opponent": "Smazik L.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "10:30:00",
-            "competition": "Setka Cup",
-            "opponent": "Semrad P.",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-11-20",
-            "time": "14:10:00",
-            "competition": "Setka Cup",
-            "opponent": "Smazik L.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-20",
-            "time": "13:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Smazik L.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-20",
-            "time": "12:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Simek J.",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-11-20",
-            "time": "10:30:00",
-            "competition": "Setka Cup",
-            "opponent": "Herrmann V.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-18",
-            "time": "13:28:00",
-            "competition": "Setka Cup",
-            "opponent": "Vlastimil Honemann",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-18",
-            "time": "12:30:00",
-            "competition": "Setka Cup",
-            "opponent": "Vlastimil Honemann",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-18",
-            "time": "12:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Herrmann V.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-18",
-            "time": "11:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Merkl R.",
             "result": "W",
             "score": "3-1"
           }
@@ -38142,193 +37338,6 @@
         "candidate_count": 0,
         "identity_note": "No unique source-scoped player candidate; history is not attached.",
         "matches": []
-      },
-      "model_record": {
-        "status": "not_applicable",
-        "identity_note": "WTT model lookup is only used for WTT listings."
-      }
-    },
-    {
-      "name": "Veigl Lukas",
-      "events": [
-        {
-          "title": "Stibor Michal vs. Veigl Lukas",
-          "competition": "Setka Cup",
-          "url": "https://polymarket.us/event/setkamecz-stimic-veiluk-2026-12-04"
-        }
-      ],
-      "history": {
-        "status": "name_initial_match_review_only",
-        "display_name": "Veigl L.",
-        "source_player_id": "626948",
-        "matches_count": 46,
-        "wins": 19,
-        "losses": 27,
-        "last_match_date": "2026-12-04",
-        "competition_matches": 46,
-        "recent_matches": [
-          {
-            "date": "2026-12-04",
-            "time": "12:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Kaderabek O.",
-            "result": "W",
-            "score": "3-0"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "11:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Makara M.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-12-04",
-            "time": "10:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Stibor M.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "20:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Krames Snr J.",
-            "result": "L",
-            "score": "0-3"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "19:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Gasparovic D.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "18:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Chalupa J.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "17:28:00",
-            "competition": "Setka Cup",
-            "opponent": "Burylov V.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "17:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Heinzl L.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "16:00:00",
-            "competition": "Setka Cup",
-            "opponent": "Burylov V.",
-            "result": "W",
-            "score": "3-1"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "14:30:00",
-            "competition": "Setka Cup",
-            "opponent": "Marek V.",
-            "result": "L",
-            "score": "0-3"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "21:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Chalupa J.",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "20:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Grubr V.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "19:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Pisa R.",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "18:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Chalupa J.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "09:18:00",
-            "competition": "Setka Cup",
-            "opponent": "Gasparovic D.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "08:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Kocvara M.",
-            "result": "L",
-            "score": "1-3"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "07:15:00",
-            "competition": "Setka Cup",
-            "opponent": "Bouska M.",
-            "result": "L",
-            "score": "0-3"
-          },
-          {
-            "date": "2026-11-28",
-            "time": "06:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Gasparovic D.",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-11-26",
-            "time": "21:13:00",
-            "competition": "Setka Cup",
-            "opponent": "Josef Dolezal",
-            "result": "L",
-            "score": "2-3"
-          },
-          {
-            "date": "2026-11-26",
-            "time": "20:45:00",
-            "competition": "Setka Cup",
-            "opponent": "Senk J.",
-            "result": "L",
-            "score": "1-3"
-          }
-        ],
-        "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
       },
       "model_record": {
         "status": "not_applicable",
