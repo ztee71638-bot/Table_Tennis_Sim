@@ -46400,7 +46400,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -46443,7 +46443,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -50464,7 +50464,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -50507,7 +50507,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -52216,7 +52216,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -52259,7 +52259,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -54270,7 +54270,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -54313,7 +54313,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -56304,13 +56304,17 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": null,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
-              "periods": {},
+              "periods": {
+                "period1": 11,
+                "period2": 11,
+                "period3": 11
+              },
               "point": null,
               "redCards": null,
               "series": null,
@@ -56347,13 +56351,17 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
               "normalTime": null,
               "penalties": null,
-              "periods": {},
+              "periods": {
+                "period1": 4,
+                "period2": 9,
+                "period3": 9
+              },
               "point": null,
               "redCards": null,
               "series": null,
@@ -185596,8 +185604,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "3f1b8271f0b0ad47b4387946a3ec98d6dc2cc731c33fd4faf2ba8fedee9858df"
+      "sha256": "4d45081798db51aca8db12b6d975ad92aba50648c833e220d1470cdd2c0fdcb8"
     }
   ],
-  "retrieved_at": "2026-12-05T01:54:24.506717+00:00"
+  "retrieved_at": "2026-12-05T07:42:46.193454+00:00"
 }
