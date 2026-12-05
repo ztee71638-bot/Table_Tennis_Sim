@@ -1,17 +1,17 @@
 {
   "source": "Polymarket US public read-only listings",
-  "retrieved_at_utc": "2026-12-05T13:38:14.975965+00:00",
+  "retrieved_at_utc": "2026-12-05T19:30:42.212527+00:00",
   "events_count": 100,
-  "players_count": 66,
+  "players_count": 65,
   "history_source": {
     "available": true,
-    "matches_loaded": 24352,
+    "matches_loaded": 24676,
     "source_key": "datasportsapi_table_tennis"
   },
   "tabletennisapi_source": {
     "available": true,
     "source": "Table Tennis API (DeveloperData)",
-    "retrieved_at_utc": "2026-12-05T13:37:59.422591+00:00",
+    "retrieved_at_utc": "2026-12-05T19:30:23.539709+00:00",
     "names_checked": 121,
     "players_checked_today": 0,
     "calls_today": 0,
@@ -2369,6 +2369,186 @@
       }
     },
     {
+      "event_id": "351670",
+      "slug": "czechligapro-id2503634977529234",
+      "title": "Vaclav Senior Hruska vs. Jan Potensky",
+      "competition": "Czech Liga Pro",
+      "start_time_utc": "2026-12-05T23:30:00Z",
+      "end_time_utc": "",
+      "active": true,
+      "closed": false,
+      "url": "https://polymarket.us/event/czechligapro-id2503634977529234",
+      "player_a": {
+        "name": "Vaclav Senior Hruska",
+        "history": {
+          "status": "not_found",
+          "candidate_count": 0,
+          "identity_note": "No unique source-scoped player candidate; history is not attached.",
+          "matches": []
+        },
+        "model_record": {
+          "status": "not_applicable",
+          "identity_note": "WTT model lookup is only used for WTT listings."
+        }
+      },
+      "player_b": {
+        "name": "Jan Potensky",
+        "history": {
+          "status": "name_initial_match_review_only",
+          "display_name": "Potensky J.",
+          "source_player_id": "145825",
+          "matches_count": 17,
+          "wins": 11,
+          "losses": 6,
+          "last_match_date": "2026-11-30",
+          "competition_matches": 17,
+          "recent_matches": [
+            {
+              "date": "2026-11-30",
+              "time": "10:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Hejduk A.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-30",
+              "time": "09:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vrba J.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-30",
+              "time": "08:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Svec J.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-30",
+              "time": "07:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Hejduk A.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-26",
+              "time": "13:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Strnad J.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-26",
+              "time": "12:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jaromir Cernik",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-25",
+              "time": "02:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mazanek S.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-25",
+              "time": "01:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Madle L.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-24",
+              "time": "23:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Hejduk A.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-17",
+              "time": "09:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Hyrsl J.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-17",
+              "time": "08:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Hejduk A.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-17",
+              "time": "07:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Svec J.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-15",
+              "time": "04:04:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Havrda L.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-15",
+              "time": "03:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Pantak J.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-15",
+              "time": "01:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Martinek J.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-15",
+              "time": "00:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Havrda L.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-14",
+              "time": "23:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mutl D.",
+              "result": "W",
+              "score": "3-1"
+            }
+          ],
+          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
+        },
+        "model_record": {
+          "status": "not_applicable",
+          "identity_note": "WTT model lookup is only used for WTT listings."
+        }
+      }
+    },
+    {
       "event_id": "349446",
       "slug": "setkameua-lobval-hrykos-2026-12-05",
       "title": "Lobas Valentyn vs. Hrynenko Kostiantyn",
@@ -3789,6 +3969,748 @@
       }
     },
     {
+      "event_id": "349634",
+      "slug": "czechligapro-id2503634977486824",
+      "title": "Marek Sedlak vs. Vladimir Postelt",
+      "competition": "Czech Liga Pro",
+      "start_time_utc": "2026-12-06T00:00:00Z",
+      "end_time_utc": "",
+      "active": true,
+      "closed": false,
+      "url": "https://polymarket.us/event/czechligapro-id2503634977486824",
+      "player_a": {
+        "name": "Marek Sedlak",
+        "history": {
+          "status": "name_initial_match_review_only",
+          "display_name": "Sedlak M.",
+          "source_player_id": "627811",
+          "matches_count": 24,
+          "wins": 12,
+          "losses": 12,
+          "last_match_date": "2026-12-04",
+          "competition_matches": 24,
+          "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "18:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Plachy J.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "17:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jaroslav Prokupek",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "16:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Plachy J.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "15:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Stacho L.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-12-02",
+              "time": "17:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Sobisek M.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-12-02",
+              "time": "16:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vladimir Cermak",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-12-02",
+              "time": "15:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Kulhanek T.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "13:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Holovatiuk Y.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "12:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Sobisek M.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "11:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Dousa T.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-25",
+              "time": "18:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Holovatiuk Y.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-25",
+              "time": "17:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Holovatiuk Y.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-25",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Pavelka R.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-25",
+              "time": "15:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Kouble D.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-19",
+              "time": "17:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Volf M.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-19",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Dedek J.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-19",
+              "time": "15:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Sochor M.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-16",
+              "time": "13:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Tuma D.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-16",
+              "time": "12:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Dalecky P.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-16",
+              "time": "11:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Pozarsky J.",
+              "result": "L",
+              "score": "0-3"
+            }
+          ],
+          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
+        },
+        "model_record": {
+          "status": "not_applicable",
+          "identity_note": "WTT model lookup is only used for WTT listings."
+        }
+      },
+      "player_b": {
+        "name": "Vladimir Postelt",
+        "history": {
+          "status": "name_initial_match_review_only",
+          "display_name": "Postelt V.",
+          "source_player_id": "649712",
+          "matches_count": 31,
+          "wins": 17,
+          "losses": 14,
+          "last_match_date": "2026-12-03",
+          "competition_matches": 31,
+          "recent_matches": [
+            {
+              "date": "2026-12-03",
+              "time": "22:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Fojt P.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-12-03",
+              "time": "21:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Dedek J.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-12-03",
+              "time": "20:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Fojt P.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-02",
+              "time": "13:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Plachy J.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-12-02",
+              "time": "11:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Kuba V.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "04:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vladimir Cermak",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "03:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Kulhanek T.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "01:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vladimir Cermak",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "00:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Tuma D.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-27",
+              "time": "04:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Trefny J.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-27",
+              "time": "02:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vladimir Cermak",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-27",
+              "time": "01:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Kouble D.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-27",
+              "time": "00:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Trefny J.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-26",
+              "time": "23:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Plachy J.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-24",
+              "time": "04:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Kouble D.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-24",
+              "time": "03:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jaroslav Prokupek",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-24",
+              "time": "02:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Parhomenko D.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-24",
+              "time": "01:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Holovatiuk Y.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-23",
+              "time": "23:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Kouble D.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-22",
+              "time": "21:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jaroslav Prokupek",
+              "result": "W",
+              "score": "3-1"
+            }
+          ],
+          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
+        },
+        "model_record": {
+          "status": "not_applicable",
+          "identity_note": "WTT model lookup is only used for WTT listings."
+        }
+      }
+    },
+    {
+      "event_id": "349633",
+      "slug": "czechligapro-id2503634977486736",
+      "title": "Tomas Postelt vs. Richard Wagner",
+      "competition": "Czech Liga Pro",
+      "start_time_utc": "2026-12-06T00:00:00Z",
+      "end_time_utc": "",
+      "active": true,
+      "closed": false,
+      "url": "https://polymarket.us/event/czechligapro-id2503634977486736",
+      "player_a": {
+        "name": "Tomas Postelt",
+        "history": {
+          "status": "name_initial_match_review_only",
+          "display_name": "Postelt T.",
+          "source_player_id": "176",
+          "matches_count": 28,
+          "wins": 11,
+          "losses": 17,
+          "last_match_date": "2026-12-03",
+          "competition_matches": 28,
+          "recent_matches": [
+            {
+              "date": "2026-12-03",
+              "time": "17:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Gireth P.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-12-03",
+              "time": "16:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jan Kanera",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-12-03",
+              "time": "15:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Bilek Z.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-02",
+              "time": "18:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vales J.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-12-02",
+              "time": "17:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vales J.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-12-02",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vojtech Koubek",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-12-02",
+              "time": "15:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Nesnera J.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-30",
+              "time": "04:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Klimenta M.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-30",
+              "time": "03:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Zeman L.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-30",
+              "time": "02:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Huk M.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-30",
+              "time": "00:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Klimenta M.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-26",
+              "time": "17:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Kycelt J.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-26",
+              "time": "16:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Nesnera J.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-26",
+              "time": "15:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Gireth P.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-23",
+              "time": "18:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Zika T.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-23",
+              "time": "17:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Zika T.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-23",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vojtech Koubek",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-23",
+              "time": "15:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Szotkowski J.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-19",
+              "time": "04:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mares E.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-19",
+              "time": "03:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Vales J.",
+              "result": "W",
+              "score": "3-2"
+            }
+          ],
+          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
+        },
+        "model_record": {
+          "status": "not_applicable",
+          "identity_note": "WTT model lookup is only used for WTT listings."
+        }
+      },
+      "player_b": {
+        "name": "Richard Wagner",
+        "history": {
+          "status": "name_initial_match_review_only",
+          "display_name": "Wagner R.",
+          "source_player_id": "302083",
+          "matches_count": 33,
+          "wins": 24,
+          "losses": 9,
+          "last_match_date": "2026-12-04",
+          "competition_matches": 33,
+          "recent_matches": [
+            {
+              "date": "2026-12-04",
+              "time": "02:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Sychra M.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "01:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Ruzicka J.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "00:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Klimenta M.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-12-03",
+              "time": "23:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Skakal M.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "13:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mecl Jr J.",
+              "result": "L",
+              "score": "2-3"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "12:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Simecek Jnr J.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "11:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Rose R.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "10:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mecl Jr J.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "09:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mecl Jr J.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "08:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Barton A.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-29",
+              "time": "07:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Simecek Jnr J.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "18:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Prikasky L.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "17:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Huk M.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Prikasky L.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "15:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jan Kanera",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "14:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Huk M.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "13:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Prikasky L.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "12:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Huk M.",
+              "result": "W",
+              "score": "3-0"
+            },
+            {
+              "date": "2026-11-21",
+              "time": "11:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Bradach P.",
+              "result": "W",
+              "score": "3-2"
+            },
+            {
+              "date": "2026-11-16",
+              "time": "22:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Rose R.",
+              "result": "L",
+              "score": "1-3"
+            }
+          ],
+          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
+        },
+        "model_record": {
+          "status": "not_applicable",
+          "identity_note": "WTT model lookup is only used for WTT listings."
+        }
+      }
+    },
+    {
       "event_id": "349635",
       "slug": "czechligapro-id2503634977489070",
       "title": "Vojtech Stach vs. Jaroslav Martinek",
@@ -5121,210 +6043,6 @@
       }
     },
     {
-      "event_id": "349638",
-      "slug": "czechligapro-id2503634977489016",
-      "title": "Leos Havrda vs. Jiri Grohsgott",
-      "competition": "Czech Liga Pro",
-      "start_time_utc": "2026-12-06T00:30:00Z",
-      "end_time_utc": "",
-      "active": true,
-      "closed": false,
-      "url": "https://polymarket.us/event/czechligapro-id2503634977489016",
-      "player_a": {
-        "name": "Leos Havrda",
-        "history": {
-          "status": "name_initial_match_review_only",
-          "display_name": "Havrda L.",
-          "source_player_id": "51737",
-          "matches_count": 20,
-          "wins": 9,
-          "losses": 11,
-          "last_match_date": "2026-12-05",
-          "competition_matches": 20,
-          "recent_matches": [
-            {
-              "date": "2026-12-05",
-              "time": "13:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Vaclavik M.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-12-05",
-              "time": "12:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Kasinski Z.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-12-05",
-              "time": "11:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Berdych P.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-12-01",
-              "time": "17:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Kulhanek P.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-12-01",
-              "time": "16:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Berdych P.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-22",
-              "time": "13:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Jaromir Cernik",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-22",
-              "time": "12:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Stach V.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-22",
-              "time": "11:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Mutl D.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "10:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Stach V.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "09:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Novotny L.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "08:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Stach V.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "07:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Martinek J.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-17",
-              "time": "13:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Madle L.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-17",
-              "time": "12:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Hyrsl J.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-17",
-              "time": "11:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Vrabec M.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "04:04:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Potensky J.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "03:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Mutl D.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "02:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Martinek J.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "01:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Pantak J.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "00:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Potensky J.",
-              "result": "W",
-              "score": "3-2"
-            }
-          ],
-          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-        },
-        "model_record": {
-          "status": "not_applicable",
-          "identity_note": "WTT model lookup is only used for WTT listings."
-        }
-      },
-      "player_b": {
-        "name": "Jiri Grohsgott",
-        "history": {
-          "status": "not_found",
-          "candidate_count": 0,
-          "identity_note": "No unique source-scoped player candidate; history is not attached.",
-          "matches": []
-        },
-        "model_record": {
-          "status": "not_applicable",
-          "identity_note": "WTT model lookup is only used for WTT listings."
-        }
-      }
-    },
-    {
       "event_id": "351349",
       "slug": "czechligapro-id2503634977528880",
       "title": "Leos Havrda vs. Vaclav Senior Hruska",
@@ -5724,12 +6442,36 @@
           "status": "name_initial_match_review_only",
           "display_name": "Huk M.",
           "source_player_id": "638671",
-          "matches_count": 30,
+          "matches_count": 33,
           "wins": 18,
-          "losses": 12,
-          "last_match_date": "2026-12-02",
-          "competition_matches": 30,
+          "losses": 15,
+          "last_match_date": "2026-12-05",
+          "competition_matches": 33,
           "recent_matches": [
+            {
+              "date": "2026-12-05",
+              "time": "17:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mecl Jr J.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Wolf F.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "15:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jan Kanera",
+              "result": "L",
+              "score": "1-3"
+            },
             {
               "date": "2026-12-02",
               "time": "04:30:00",
@@ -5865,30 +6607,6 @@
               "opponent": "Wagner R.",
               "result": "W",
               "score": "3-1"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "13:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Bradach P.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "12:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Wagner R.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "11:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Prikasky L.",
-              "result": "W",
-              "score": "3-0"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -7991,12 +8709,36 @@
           "status": "name_initial_match_review_only",
           "display_name": "Wolf F.",
           "source_player_id": "754039",
-          "matches_count": 11,
-          "wins": 6,
-          "losses": 5,
-          "last_match_date": "2026-12-03",
-          "competition_matches": 11,
+          "matches_count": 14,
+          "wins": 8,
+          "losses": 6,
+          "last_match_date": "2026-12-05",
+          "competition_matches": 14,
           "recent_matches": [
+            {
+              "date": "2026-12-05",
+              "time": "17:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jan Kanera",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Huk M.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "15:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mecl Jr J.",
+              "result": "W",
+              "score": "3-1"
+            },
             {
               "date": "2026-12-03",
               "time": "17:00:00",
@@ -10476,12 +11218,36 @@
           "status": "name_initial_match_review_only",
           "display_name": "Huk M.",
           "source_player_id": "638671",
-          "matches_count": 30,
+          "matches_count": 33,
           "wins": 18,
-          "losses": 12,
-          "last_match_date": "2026-12-02",
-          "competition_matches": 30,
+          "losses": 15,
+          "last_match_date": "2026-12-05",
+          "competition_matches": 33,
           "recent_matches": [
+            {
+              "date": "2026-12-05",
+              "time": "17:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mecl Jr J.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Wolf F.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "15:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jan Kanera",
+              "result": "L",
+              "score": "1-3"
+            },
             {
               "date": "2026-12-02",
               "time": "04:30:00",
@@ -10617,173 +11383,9 @@
               "opponent": "Wagner R.",
               "result": "W",
               "score": "3-1"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "13:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Bradach P.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "12:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Wagner R.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "11:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Prikasky L.",
-              "result": "W",
-              "score": "3-0"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-        },
-        "model_record": {
-          "status": "not_applicable",
-          "identity_note": "WTT model lookup is only used for WTT listings."
-        }
-      }
-    },
-    {
-      "event_id": "349784",
-      "slug": "czechligapro-id2503634977488994",
-      "title": "Vojtech Stach vs. Jiri Grohsgott",
-      "competition": "Czech Liga Pro",
-      "start_time_utc": "2026-12-06T01:30:00Z",
-      "end_time_utc": "",
-      "active": true,
-      "closed": false,
-      "url": "https://polymarket.us/event/czechligapro-id2503634977488994",
-      "player_a": {
-        "name": "Vojtech Stach",
-        "history": {
-          "status": "name_initial_match_review_only",
-          "display_name": "Stach V.",
-          "source_player_id": "115023",
-          "matches_count": 12,
-          "wins": 5,
-          "losses": 7,
-          "last_match_date": "2026-11-29",
-          "competition_matches": 12,
-          "recent_matches": [
-            {
-              "date": "2026-11-29",
-              "time": "01:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Cupec D.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-29",
-              "time": "00:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Mutl D.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-22",
-              "time": "13:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Mutl D.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-22",
-              "time": "12:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Havrda L.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-22",
-              "time": "11:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Jaromir Cernik",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-22",
-              "time": "09:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Hyrsl J.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-22",
-              "time": "08:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Vrabec M.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-22",
-              "time": "07:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Jaromir Cernik",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "10:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Havrda L.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "09:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Martinek J.",
-              "result": "L",
-              "score": "1-3"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "08:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Havrda L.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "07:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Novotny L.",
-              "result": "W",
-              "score": "3-1"
-            }
-          ],
-          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-        },
-        "model_record": {
-          "status": "not_applicable",
-          "identity_note": "WTT model lookup is only used for WTT listings."
-        }
-      },
-      "player_b": {
-        "name": "Jiri Grohsgott",
-        "history": {
-          "status": "not_found",
-          "candidate_count": 0,
-          "identity_note": "No unique source-scoped player candidate; history is not attached.",
-          "matches": []
         },
         "model_record": {
           "status": "not_applicable",
@@ -11845,12 +12447,36 @@
           "status": "name_initial_match_review_only",
           "display_name": "Wolf F.",
           "source_player_id": "754039",
-          "matches_count": 11,
-          "wins": 6,
-          "losses": 5,
-          "last_match_date": "2026-12-03",
-          "competition_matches": 11,
+          "matches_count": 14,
+          "wins": 8,
+          "losses": 6,
+          "last_match_date": "2026-12-05",
+          "competition_matches": 14,
           "recent_matches": [
+            {
+              "date": "2026-12-05",
+              "time": "17:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jan Kanera",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Huk M.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "15:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mecl Jr J.",
+              "result": "W",
+              "score": "3-1"
+            },
             {
               "date": "2026-12-03",
               "time": "17:00:00",
@@ -14307,122 +14933,6 @@
       }
     },
     {
-      "event_id": "350074",
-      "slug": "czechligapro-id2503634977489128",
-      "title": "Jiri Grohsgott vs. Jaroslav Martinek",
-      "competition": "Czech Liga Pro",
-      "start_time_utc": "2026-12-06T02:30:00Z",
-      "end_time_utc": "",
-      "active": true,
-      "closed": false,
-      "url": "https://polymarket.us/event/czechligapro-id2503634977489128",
-      "player_a": {
-        "name": "Jiri Grohsgott",
-        "history": {
-          "status": "not_found",
-          "candidate_count": 0,
-          "identity_note": "No unique source-scoped player candidate; history is not attached.",
-          "matches": []
-        },
-        "model_record": {
-          "status": "not_applicable",
-          "identity_note": "WTT model lookup is only used for WTT listings."
-        }
-      },
-      "player_b": {
-        "name": "Jaroslav Martinek",
-        "history": {
-          "status": "name_initial_match_review_only",
-          "display_name": "Martinek J.",
-          "source_player_id": "731843",
-          "matches_count": 9,
-          "wins": 6,
-          "losses": 3,
-          "last_match_date": "2026-11-21",
-          "competition_matches": 9,
-          "recent_matches": [
-            {
-              "date": "2026-11-21",
-              "time": "10:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Novotny L.",
-              "result": "L",
-              "score": "2-3"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "09:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Stach V.",
-              "result": "W",
-              "score": "3-1"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "08:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Novotny L.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "07:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Havrda L.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "04:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Pantak J.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "02:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Havrda L.",
-              "result": "W",
-              "score": "3-0"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "01:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Potensky J.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "00:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Mutl D.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-14",
-              "time": "23:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Pantak J.",
-              "result": "W",
-              "score": "3-2"
-            }
-          ],
-          "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-        },
-        "model_record": {
-          "status": "not_applicable",
-          "identity_note": "WTT model lookup is only used for WTT listings."
-        }
-      }
-    },
-    {
       "event_id": "350072",
       "slug": "czechligapro-id2503634977486764",
       "title": "Martin Huk vs. Richard Wagner",
@@ -14438,12 +14948,36 @@
           "status": "name_initial_match_review_only",
           "display_name": "Huk M.",
           "source_player_id": "638671",
-          "matches_count": 30,
+          "matches_count": 33,
           "wins": 18,
-          "losses": 12,
-          "last_match_date": "2026-12-02",
-          "competition_matches": 30,
+          "losses": 15,
+          "last_match_date": "2026-12-05",
+          "competition_matches": 33,
           "recent_matches": [
+            {
+              "date": "2026-12-05",
+              "time": "17:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mecl Jr J.",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Wolf F.",
+              "result": "L",
+              "score": "1-3"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "15:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jan Kanera",
+              "result": "L",
+              "score": "1-3"
+            },
             {
               "date": "2026-12-02",
               "time": "04:30:00",
@@ -14579,30 +15113,6 @@
               "opponent": "Wagner R.",
               "result": "W",
               "score": "3-1"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "13:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Bradach P.",
-              "result": "W",
-              "score": "3-2"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "12:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Wagner R.",
-              "result": "L",
-              "score": "0-3"
-            },
-            {
-              "date": "2026-11-21",
-              "time": "11:00:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Prikasky L.",
-              "result": "W",
-              "score": "3-0"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -16151,12 +16661,36 @@
           "status": "name_initial_match_review_only",
           "display_name": "Wolf F.",
           "source_player_id": "754039",
-          "matches_count": 11,
-          "wins": 6,
-          "losses": 5,
-          "last_match_date": "2026-12-03",
-          "competition_matches": 11,
+          "matches_count": 14,
+          "wins": 8,
+          "losses": 6,
+          "last_match_date": "2026-12-05",
+          "competition_matches": 14,
           "recent_matches": [
+            {
+              "date": "2026-12-05",
+              "time": "17:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Jan Kanera",
+              "result": "L",
+              "score": "0-3"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "16:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Huk M.",
+              "result": "W",
+              "score": "3-1"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "15:00:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Mecl Jr J.",
+              "result": "W",
+              "score": "3-1"
+            },
             {
               "date": "2026-12-03",
               "time": "17:00:00",
@@ -25179,12 +25713,20 @@
           "status": "name_initial_match_review_only",
           "display_name": "Berdych P.",
           "source_player_id": "685520",
-          "matches_count": 22,
-          "wins": 9,
+          "matches_count": 23,
+          "wins": 10,
           "losses": 13,
           "last_match_date": "2026-12-05",
-          "competition_matches": 22,
+          "competition_matches": 23,
           "recent_matches": [
+            {
+              "date": "2026-12-05",
+              "time": "13:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Kasinski Z.",
+              "result": "W",
+              "score": "3-0"
+            },
             {
               "date": "2026-12-05",
               "time": "12:30:00",
@@ -25336,14 +25878,6 @@
               "opponent": "Kulhanek P.",
               "result": "L",
               "score": "2-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "09:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Pleskot J.",
-              "result": "L",
-              "score": "1-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -28393,12 +28927,20 @@
           "status": "name_initial_match_review_only",
           "display_name": "Berdych P.",
           "source_player_id": "685520",
-          "matches_count": 22,
-          "wins": 9,
+          "matches_count": 23,
+          "wins": 10,
           "losses": 13,
           "last_match_date": "2026-12-05",
-          "competition_matches": 22,
+          "competition_matches": 23,
           "recent_matches": [
+            {
+              "date": "2026-12-05",
+              "time": "13:30:00",
+              "competition": "Czech Liga Pro",
+              "opponent": "Kasinski Z.",
+              "result": "W",
+              "score": "3-0"
+            },
             {
               "date": "2026-12-05",
               "time": "12:30:00",
@@ -28550,14 +29092,6 @@
               "opponent": "Kulhanek P.",
               "result": "L",
               "score": "2-3"
-            },
-            {
-              "date": "2026-11-15",
-              "time": "09:30:00",
-              "competition": "Czech Liga Pro",
-              "opponent": "Pleskot J.",
-              "result": "L",
-              "score": "1-3"
             }
           ],
           "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -31239,12 +31773,36 @@
         "status": "name_initial_match_review_only",
         "display_name": "Wolf F.",
         "source_player_id": "754039",
-        "matches_count": 11,
-        "wins": 6,
-        "losses": 5,
-        "last_match_date": "2026-12-03",
-        "competition_matches": 11,
+        "matches_count": 14,
+        "wins": 8,
+        "losses": 6,
+        "last_match_date": "2026-12-05",
+        "competition_matches": 14,
         "recent_matches": [
+          {
+            "date": "2026-12-05",
+            "time": "17:30:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Jan Kanera",
+            "result": "L",
+            "score": "0-3"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "16:00:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Huk M.",
+            "result": "W",
+            "score": "3-1"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "15:00:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Mecl Jr J.",
+            "result": "W",
+            "score": "3-1"
+          },
           {
             "date": "2026-12-03",
             "time": "17:00:00",
@@ -32756,6 +33314,11 @@
       "name": "Jan Potensky",
       "events": [
         {
+          "title": "Vaclav Senior Hruska vs. Jan Potensky",
+          "competition": "Czech Liga Pro",
+          "url": "https://polymarket.us/event/czechligapro-id2503634977529234"
+        },
+        {
           "title": "Jaroslav Martinek vs. Jan Potensky",
           "competition": "Czech Liga Pro",
           "url": "https://polymarket.us/event/czechligapro-id2503634977489100"
@@ -32939,11 +33502,6 @@
           "url": "https://polymarket.us/event/czechligapro-id2503634977489100"
         },
         {
-          "title": "Jiri Grohsgott vs. Jaroslav Martinek",
-          "competition": "Czech Liga Pro",
-          "url": "https://polymarket.us/event/czechligapro-id2503634977489128"
-        },
-        {
           "title": "Vaclav Senior Hruska vs. Jaroslav Martinek",
           "competition": "Czech Liga Pro",
           "url": "https://polymarket.us/event/czechligapro-id2503634977528886"
@@ -33038,36 +33596,6 @@
           }
         ],
         "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
-      },
-      "model_record": {
-        "status": "not_applicable",
-        "identity_note": "WTT model lookup is only used for WTT listings."
-      }
-    },
-    {
-      "name": "Jiri Grohsgott",
-      "events": [
-        {
-          "title": "Leos Havrda vs. Jiri Grohsgott",
-          "competition": "Czech Liga Pro",
-          "url": "https://polymarket.us/event/czechligapro-id2503634977489016"
-        },
-        {
-          "title": "Vojtech Stach vs. Jiri Grohsgott",
-          "competition": "Czech Liga Pro",
-          "url": "https://polymarket.us/event/czechligapro-id2503634977488994"
-        },
-        {
-          "title": "Jiri Grohsgott vs. Jaroslav Martinek",
-          "competition": "Czech Liga Pro",
-          "url": "https://polymarket.us/event/czechligapro-id2503634977489128"
-        }
-      ],
-      "history": {
-        "status": "not_found",
-        "candidate_count": 0,
-        "identity_note": "No unique source-scoped player candidate; history is not attached.",
-        "matches": []
       },
       "model_record": {
         "status": "not_applicable",
@@ -35265,11 +35793,6 @@
       "name": "Leos Havrda",
       "events": [
         {
-          "title": "Leos Havrda vs. Jiri Grohsgott",
-          "competition": "Czech Liga Pro",
-          "url": "https://polymarket.us/event/czechligapro-id2503634977489016"
-        },
-        {
           "title": "Leos Havrda vs. Vaclav Senior Hruska",
           "competition": "Czech Liga Pro",
           "url": "https://polymarket.us/event/czechligapro-id2503634977528880"
@@ -36040,6 +36563,11 @@
       "name": "Marek Sedlak",
       "events": [
         {
+          "title": "Marek Sedlak vs. Vladimir Postelt",
+          "competition": "Czech Liga Pro",
+          "url": "https://polymarket.us/event/czechligapro-id2503634977486824"
+        },
+        {
           "title": "Marek Sedlak vs. Pavel Fojt",
           "competition": "Czech Liga Pro",
           "url": "https://polymarket.us/event/czechligapro-id2503634977486748"
@@ -36312,12 +36840,36 @@
         "status": "name_initial_match_review_only",
         "display_name": "Huk M.",
         "source_player_id": "638671",
-        "matches_count": 30,
+        "matches_count": 33,
         "wins": 18,
-        "losses": 12,
-        "last_match_date": "2026-12-02",
-        "competition_matches": 30,
+        "losses": 15,
+        "last_match_date": "2026-12-05",
+        "competition_matches": 33,
         "recent_matches": [
+          {
+            "date": "2026-12-05",
+            "time": "17:00:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Mecl Jr J.",
+            "result": "L",
+            "score": "0-3"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "16:00:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Wolf F.",
+            "result": "L",
+            "score": "1-3"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "15:30:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Jan Kanera",
+            "result": "L",
+            "score": "1-3"
+          },
           {
             "date": "2026-12-02",
             "time": "04:30:00",
@@ -36453,30 +37005,6 @@
             "opponent": "Wagner R.",
             "result": "W",
             "score": "3-1"
-          },
-          {
-            "date": "2026-11-21",
-            "time": "13:30:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Bradach P.",
-            "result": "W",
-            "score": "3-2"
-          },
-          {
-            "date": "2026-11-21",
-            "time": "12:00:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Wagner R.",
-            "result": "L",
-            "score": "0-3"
-          },
-          {
-            "date": "2026-11-21",
-            "time": "11:00:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Prikasky L.",
-            "result": "W",
-            "score": "3-0"
           }
         ],
         "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -37565,12 +38093,20 @@
         "status": "name_initial_match_review_only",
         "display_name": "Berdych P.",
         "source_player_id": "685520",
-        "matches_count": 22,
-        "wins": 9,
+        "matches_count": 23,
+        "wins": 10,
         "losses": 13,
         "last_match_date": "2026-12-05",
-        "competition_matches": 22,
+        "competition_matches": 23,
         "recent_matches": [
+          {
+            "date": "2026-12-05",
+            "time": "13:30:00",
+            "competition": "Czech Liga Pro",
+            "opponent": "Kasinski Z.",
+            "result": "W",
+            "score": "3-0"
+          },
           {
             "date": "2026-12-05",
             "time": "12:30:00",
@@ -37722,14 +38258,6 @@
             "opponent": "Kulhanek P.",
             "result": "L",
             "score": "2-3"
-          },
-          {
-            "date": "2026-11-15",
-            "time": "09:30:00",
-            "competition": "Czech Liga Pro",
-            "opponent": "Pleskot J.",
-            "result": "L",
-            "score": "1-3"
           }
         ],
         "identity_note": "Initial/surname-format candidate in DataSportsAPI. Review the source ID and competition before relying on this history; it is not a confirmed identity."
@@ -38277,6 +38805,11 @@
     {
       "name": "Richard Wagner",
       "events": [
+        {
+          "title": "Tomas Postelt vs. Richard Wagner",
+          "competition": "Czech Liga Pro",
+          "url": "https://polymarket.us/event/czechligapro-id2503634977486736"
+        },
         {
           "title": "Richard Wagner vs. Filip Wolf",
           "competition": "Czech Liga Pro",
@@ -39705,6 +40238,11 @@
       "name": "Tomas Postelt",
       "events": [
         {
+          "title": "Tomas Postelt vs. Richard Wagner",
+          "competition": "Czech Liga Pro",
+          "url": "https://polymarket.us/event/czechligapro-id2503634977486736"
+        },
+        {
           "title": "Tomas Postelt vs. Martin Huk",
           "competition": "Czech Liga Pro",
           "url": "https://polymarket.us/event/czechligapro-id2503634977486772"
@@ -40114,6 +40652,11 @@
       "name": "Vaclav Senior Hruska",
       "events": [
         {
+          "title": "Vaclav Senior Hruska vs. Jan Potensky",
+          "competition": "Czech Liga Pro",
+          "url": "https://polymarket.us/event/czechligapro-id2503634977529234"
+        },
+        {
           "title": "Leos Havrda vs. Vaclav Senior Hruska",
           "competition": "Czech Liga Pro",
           "url": "https://polymarket.us/event/czechligapro-id2503634977528880"
@@ -40143,6 +40686,11 @@
     {
       "name": "Vladimir Postelt",
       "events": [
+        {
+          "title": "Marek Sedlak vs. Vladimir Postelt",
+          "competition": "Czech Liga Pro",
+          "url": "https://polymarket.us/event/czechligapro-id2503634977486824"
+        },
         {
           "title": "Vladimir Postelt vs. Jiri Plachy",
           "competition": "Czech Liga Pro",
@@ -40344,11 +40892,6 @@
           "title": "Vojtech Stach vs. Jaroslav Martinek",
           "competition": "Czech Liga Pro",
           "url": "https://polymarket.us/event/czechligapro-id2503634977489070"
-        },
-        {
-          "title": "Vojtech Stach vs. Jiri Grohsgott",
-          "competition": "Czech Liga Pro",
-          "url": "https://polymarket.us/event/czechligapro-id2503634977488994"
         },
         {
           "title": "Vojtech Stach vs. Vaclav Senior Hruska",
