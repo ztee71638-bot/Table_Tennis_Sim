@@ -47411,7 +47411,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -47454,7 +47454,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": null,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -104879,7 +104879,7 @@
               "penalties": null,
               "periods": {
                 "period1": 7,
-                "period2": 4,
+                "period2": 5,
                 "period3": 6
               },
               "point": null,
@@ -104918,7 +104918,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 2,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -104926,7 +104926,7 @@
               "penalties": null,
               "periods": {
                 "period1": 11,
-                "period2": 8,
+                "period2": 11,
                 "period3": 11
               },
               "point": null,
@@ -107662,7 +107662,7 @@
               "sport": "table-tennis"
             },
             "levels": [],
-            "lineupsAvailable": null,
+            "lineupsAvailable": false,
             "lineupsConfirmed": null,
             "matchFormat": null,
             "matchesInTie": null,
@@ -185604,8 +185604,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "4d45081798db51aca8db12b6d975ad92aba50648c833e220d1470cdd2c0fdcb8"
+      "sha256": "5d895864ba021a7e9a721caa30e942c7c61098650bba25ba711898ad7987502b"
     }
   ],
-  "retrieved_at": "2026-12-05T07:42:46.193454+00:00"
+  "retrieved_at": "2026-12-05T13:33:44.759079+00:00"
 }
