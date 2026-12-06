@@ -45810,7 +45810,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 1,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -45818,8 +45818,8 @@
               "penalties": null,
               "periods": {
                 "period1": 15,
-                "period2": 8,
-                "period3": 8
+                "period2": 11,
+                "period3": 11
               },
               "point": null,
               "redCards": null,
@@ -45857,7 +45857,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 1,
+              "current": 0,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -45865,8 +45865,8 @@
               "penalties": null,
               "periods": {
                 "period1": 13,
-                "period2": 11,
-                "period3": 11
+                "period2": 3,
+                "period3": 7
               },
               "point": null,
               "redCards": null,
@@ -45929,7 +45929,7 @@
             "unofficial": null,
             "varCheck": null,
             "venue": null,
-            "winner": null,
+            "winner": "away",
             "xgAvailable": null
           },
           {
@@ -52943,7 +52943,8 @@
               "penalties": null,
               "periods": {
                 "period1": 9,
-                "period2": 10
+                "period2": 10,
+                "period3": 4
               },
               "point": null,
               "redCards": null,
@@ -52981,7 +52982,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 1,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -52989,7 +52990,8 @@
               "penalties": null,
               "periods": {
                 "period1": 11,
-                "period2": 12
+                "period2": 12,
+                "period3": 11
               },
               "point": null,
               "redCards": null,
@@ -183865,8 +183867,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "04cb524a2fadc4644120360bd6db3bbf11efda7017915fcdafbc46e01a62690d"
+      "sha256": "f5e18eca2ff1ffaf90ea11cf379b13cc15cc483153def32d950ff4ec22ea9d93"
     }
   ],
-  "retrieved_at": "2026-12-06T07:41:18.819433+00:00"
+  "retrieved_at": "2026-12-06T13:28:24.545885+00:00"
 }
