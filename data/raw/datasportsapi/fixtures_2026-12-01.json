@@ -111218,12 +111218,12 @@
           "date": "2026-12-01",
           "hasNextPage": true,
           "leagueCount": 10,
-          "nextCursor": "TOvqVAn_GjCufEGoWl4caMc4",
+          "nextCursor": "ZortemNPi_1-V0jT3ndJLICF",
           "page": 0,
           "sport": "table-tennis"
         }
       },
-      "sha256": "20e92bd79b6cb1e3e24e0fc07488c5c127290da5a676258d01f53f17f05cfcd3"
+      "sha256": "aa9c005daf042ce86720e4797f7c14e06ef4d740d9494c8bf12a9a0ef90cd964"
     },
     {
       "page": 1,
@@ -188839,5 +188839,5 @@
       "sha256": "7eac8aea8d6b4bf60a1b1634e555821f27b20b5181142e6ad327696c1514c4af"
     }
   ],
-  "retrieved_at": "2026-12-06T13:27:38.499763+00:00"
+  "retrieved_at": "2026-12-06T19:22:42.939672+00:00"
 }

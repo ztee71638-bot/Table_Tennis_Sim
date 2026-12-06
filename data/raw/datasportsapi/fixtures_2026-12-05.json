@@ -94668,7 +94668,7 @@
             "homeRecord": null,
             "homeScore": {
               "aggregated": null,
-              "current": 2,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -97631,7 +97631,7 @@
             "awayRecord": null,
             "awayScore": {
               "aggregated": null,
-              "current": 2,
+              "current": 3,
               "errors": null,
               "hits": null,
               "innings": {},
@@ -183867,8 +183867,8 @@
           "sport": "table-tennis"
         }
       },
-      "sha256": "f5e18eca2ff1ffaf90ea11cf379b13cc15cc483153def32d950ff4ec22ea9d93"
+      "sha256": "8f6894fba081e2d01d1f4f6aaa549d2fa90c6061bb1cf11761561cb6de2c0788"
     }
   ],
-  "retrieved_at": "2026-12-06T13:28:24.545885+00:00"
+  "retrieved_at": "2026-12-06T19:23:22.031439+00:00"
 }
